@@ -1,0 +1,98 @@
+project:
+  name: IDS_Attention_Ablation
+  seed_list: [42, 123, 2024, 3407, 7777]
+  device: cuda
+
+paths:
+  # Replace this with the local folder containing the downloaded dataset files.
+  # Example on Windows:
+  # data_dir: "D:/path/to/your/datasets"
+  data_dir: "PATH_TO_DOWNLOADED_DATASETS"
+
+  output_dir: "outputs"
+  results_dir: "outputs/results"
+  figures_dir: "outputs/figures"
+  models_dir: "outputs/models"
+  logs_dir: "outputs/logs"
+
+datasets:
+  CICIDS:
+    file: "CICIDS.csv"
+    label_column: "Label"
+    normal_labels: [1]
+
+  Edge:
+    file: "Edge_Dataset.csv"
+    label_column: "Attack_type"
+    binary_label_column: "Attack_label"
+    normal_labels: ["Normal"]
+
+  MQTT:
+    file: "MQTT_IOT_IDS2020.csv"
+    label_column: "target"
+    normal_labels: ["Benign"]
+
+  X_IIOTID:
+    file: "X-IIOTID dataset.csv"
+    label_column: "class1"
+    normal_labels: ["Normal"]
+
+experiment:
+  task_modes: ["multiclass", "binary"]
+  test_size: 0.20
+  val_size: 0.10
+  scale_method: "minmax"
+  leakage_safe: true
+
+model:
+  batch_size: 128
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  dropout: 0.2
+  hidden_dim: 64
+  num_workers: 0
+  early_stopping_patience: 10
+  early_stopping_min_delta: 0.0001
+
+ablations:
+  architecture:
+    enabled: true
+    variants:
+      - "MLP"
+      - "SHAT"
+      - "SHAT_MI"
+      - "SHAT_CA"
+      - "SHAT_CA_MI"
+
+  mi_feature_sizes:
+    enabled: true
+    variants:
+      - "SHAT_CA_MI"
+    values: [10, 20, 30, 50, 100]
+
+  hidden_dims:
+    enabled: true
+    variants:
+      - "SHAT"
+      - "SHAT_CA"
+      - "SHAT_CA_MI"
+    values: [16, 32, 64, 128]
+
+metrics:
+  average: "macro"
+  compute_auc: true
+  save_confusion_matrix: true
+
+preprocessing:
+  drop_duplicate_rows: true
+  missing_strategy: "median"
+  categorical_strategy: "ordinal"
+  drop_high_cardinality_text: true
+  max_categorical_unique: 100
+  high_cardinality_ratio: 0.50
+  binary_normal_values:
+    - "Normal"
+    - "Benign"
+    - 0
+    - "0"

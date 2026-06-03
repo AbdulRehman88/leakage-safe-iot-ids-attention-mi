@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+/outputs/logs/
+
+# Raw/private datasets at project root
+/data/
+/datasets/
+/raw/
+*.xlsx
+*.xls
+
+# Large generated files / trained models at project root or outputs
+/outputs/models/
+/models/
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.ckpt
+
+# Temporary/cache
+.cache/
+*.tmp
+*.bak
+
+# Local configs with private absolute paths
+configs/config.yaml
+
+# Temporary inspection files
+attention_models_architecture.txt
+requirements_full.txt
+
+# Keep source folders even though they are named data/models
+!src/data/
+!src/data/**
+!src/models/
+!src/models/**
+
+# Keep paper-ready summaries if intentionally added later
+!outputs/paper_ready/
+!outputs/paper_ready/tables/
+!outputs/paper_ready/figures/
+!outputs/paper_ready/tables/*.csv
+!outputs/paper_ready/tables/*.tex
+!outputs/paper_ready/figures/*.png
+!outputs/paper_ready/figures/*.pdf
