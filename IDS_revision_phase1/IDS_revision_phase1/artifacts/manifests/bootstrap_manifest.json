@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-07-22T05:36:31.567968+00:00",
+  "project_root": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1",
+  "data_dir": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper",
+  "legacy_project_dir": "D:\\Dr_Abdul_Rehman\\IDS_Original",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "datasets": [
+    {
+      "dataset": "CICIDS",
+      "file": "CICIDS.csv",
+      "absolute_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\CICIDS.csv",
+      "sha256": "506ba82539eef380c4b687be70210d77a969ad91add1883f39637bd9ad85328c",
+      "hash_verified": true
+    },
+    {
+      "dataset": "Edge",
+      "file": "Edge_Dataset.csv",
+      "absolute_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\Edge_Dataset.csv",
+      "sha256": "e7921b8df1acc7db7c179000a8b9d893741ab3efe14576d3d5be516c45ea2539",
+      "hash_verified": true
+    },
+    {
+      "dataset": "MQTT",
+      "file": "MQTT_IOT_IDS2020.csv",
+      "absolute_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\MQTT_IOT_IDS2020.csv",
+      "sha256": "80fd3ad4a3c4a95bd239150b1aef2bc457b86dd5dcdc468413e46b9548da9da4",
+      "hash_verified": true
+    },
+    {
+      "dataset": "X_IIOTID",
+      "file": "X-IIOTID dataset.csv",
+      "absolute_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\X-IIOTID dataset.csv",
+      "sha256": "619278b247e17966c6fd4d11cb17ca4702e04c321309bd19f271f6f5a6d15123",
+      "hash_verified": true
+    }
+  ]
+}

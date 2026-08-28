@@ -1,0 +1,76 @@
+{
+  "generated_utc": "2026-07-31T13:11:51.139509+00:00",
+  "style_lock_sha256": "0e7750437e69ea304aaf6e6e99635d29b4d2b32fb8d83688e40ce6322a9da36a",
+  "schema_version": 1,
+  "style_identity": "original_ids_manuscript_publication_style",
+  "source_of_truth": {
+    "plotting_script": "generate_paper_tables_figures_publication.py",
+    "manuscript_proof": "IoT-68481-2026_Proof_hi.pdf"
+  },
+  "font": {
+    "family": "Times New Roman",
+    "available_on_current_system": true,
+    "resolved_font_path": "C:\\Windows\\Fonts\\times.ttf",
+    "base_size": 18,
+    "title_size": 22,
+    "label_size": 20,
+    "tick_size": 18,
+    "legend_size": 17,
+    "annotation_size": 16
+  },
+  "rendering": {
+    "dpi": 600,
+    "axes_line_width": 1.15,
+    "tight_layout_padding": 0.8,
+    "pdf_fonttype": 42,
+    "ps_fonttype": 42
+  },
+  "model_colors": {
+    "MLP": "#005F56",
+    "SHAT": "#37C6A3",
+    "SHAT+MI": "#A8E6CF",
+    "SHAT+CA": "#FFD166",
+    "SHAT+CA+MI": "#5E548E",
+    "RandomForest": "#118AB2",
+    "XGBoost": "#EF476F"
+  },
+  "original_neural_model_colors": {
+    "MLP": "#005F56",
+    "SHAT": "#37C6A3",
+    "SHAT+MI": "#A8E6CF",
+    "SHAT+CA": "#FFD166",
+    "SHAT+CA+MI": "#5E548E"
+  },
+  "random_forest_color_source": "unused_original_LINE_COLORS_entry_5",
+  "xgboost_color_source": "unused_original_LINE_COLORS_entry_6",
+  "original_line_colors": [
+    "#005F56",
+    "#37C6A3",
+    "#FFD166",
+    "#5E548E",
+    "#118AB2",
+    "#EF476F",
+    "#8D99AE",
+    "#2A9D8F"
+  ],
+  "confusion_matrix_colors": [
+    "#FFFFFF",
+    "#EAF4FF",
+    "#BBDDF6",
+    "#6BAED6",
+    "#2171B5",
+    "#08306B"
+  ],
+  "distribution_fill_color": "#2FBF71",
+  "distribution_edge_color": "#064E3B",
+  "preservation_policy": {
+    "existing_neural_colors_changed": false,
+    "font_family_changed": false,
+    "font_sizes_changed": false,
+    "confusion_matrix_palette_changed": false,
+    "existing_figures_redesigned": false,
+    "new_baseline_colors_invented": false
+  },
+  "palette_csv_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\locked_model_color_mapping.csv",
+  "all_checks_passed": true
+}

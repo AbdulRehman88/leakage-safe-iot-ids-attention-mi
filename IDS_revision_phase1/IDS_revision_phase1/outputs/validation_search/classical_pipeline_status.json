@@ -1,0 +1,71 @@
+{
+  "updated_utc": "2026-07-29T16:28:16.432524+00:00",
+  "total_jobs": 8,
+  "completed_jobs": 8,
+  "failed_jobs": 0,
+  "currently_running": null,
+  "jobs": [
+    {
+      "dataset": "CICIDS",
+      "task": "binary",
+      "status": "completed",
+      "failed_stage": "",
+      "return_code": 0,
+      "completed_utc": "2026-07-29T16:01:13.824569+00:00"
+    },
+    {
+      "dataset": "CICIDS",
+      "task": "multiclass",
+      "status": "completed",
+      "failed_stage": "",
+      "return_code": 0,
+      "completed_utc": "2026-07-29T16:01:38.292561+00:00"
+    },
+    {
+      "dataset": "Edge",
+      "task": "binary",
+      "status": "completed",
+      "failed_stage": "",
+      "return_code": 0,
+      "completed_utc": "2026-07-29T16:02:03.634012+00:00"
+    },
+    {
+      "dataset": "Edge",
+      "task": "multiclass",
+      "status": "completed",
+      "failed_stage": "",
+      "return_code": 0,
+      "completed_utc": "2026-07-29T16:03:19.019953+00:00"
+    },
+    {
+      "dataset": "MQTT",
+      "task": "binary",
+      "status": "already_complete",
+      "completed_utc": "2026-07-29T16:03:19.019953+00:00"
+    },
+    {
+      "dataset": "MQTT",
+      "task": "multiclass",
+      "status": "completed",
+      "failed_stage": "",
+      "return_code": 0,
+      "completed_utc": "2026-07-29T16:03:44.566813+00:00"
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task": "binary",
+      "status": "completed",
+      "failed_stage": "",
+      "return_code": 0,
+      "completed_utc": "2026-07-29T16:17:06.654735+00:00"
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task": "multiclass",
+      "status": "completed",
+      "failed_stage": "",
+      "return_code": 0,
+      "completed_utc": "2026-07-29T16:28:16.432524+00:00"
+    }
+  ]
+}

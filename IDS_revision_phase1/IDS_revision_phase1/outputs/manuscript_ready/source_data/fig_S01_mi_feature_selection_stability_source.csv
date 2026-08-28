@@ -1,0 +1,17 @@
+dataset,task_mode,model_name,effective_k,mean_pairwise_jaccard,std_pairwise_jaccard,seed_count,pair_count,input_feature_count,full_feature_selection,policy
+CICIDS,binary,SHAT+CA+MI,76,1.0,0.0,5,10,,False,group_contained_identical_features
+CICIDS,binary,SHAT+MI,76,1.0,0.0,5,10,,False,group_contained_identical_features
+Edge,binary,SHAT+CA+MI,54,1.0,0.0,5,10,,False,group_contained_identical_features
+Edge,binary,SHAT+MI,50,0.8838438455530575,0.0358822113123816,5,10,,False,group_contained_identical_features
+MQTT,binary,SHAT+CA+MI,32,1.0,0.0,5,10,,False,group_contained_identical_features
+MQTT,binary,SHAT+MI,30,0.9366935483870968,0.0510416556060497,5,10,,False,group_contained_identical_features
+X_IIOTID,binary,SHAT+CA+MI,50,1.0,0.0,5,10,,False,group_contained_identical_features
+X_IIOTID,binary,SHAT+MI,50,1.0,0.0,5,10,,False,group_contained_identical_features
+CICIDS,multiclass,SHAT+CA+MI,76,1.0,0.0,5,10,,False,group_contained_identical_features
+CICIDS,multiclass,SHAT+MI,50,0.9725490196078432,0.0189429761388097,5,10,,False,group_contained_identical_features
+Edge,multiclass,SHAT+CA+MI,10,1.0,0.0,5,10,,False,group_contained_identical_features
+Edge,multiclass,SHAT+MI,10,1.0,0.0,5,10,,False,group_contained_identical_features
+MQTT,multiclass,SHAT+CA+MI,20,0.9142857142857144,0.0301169300968417,5,10,,False,group_contained_identical_features
+MQTT,multiclass,SHAT+MI,32,1.0,0.0,5,10,,False,group_contained_identical_features
+X_IIOTID,multiclass,SHAT+CA+MI,50,1.0,0.0,5,10,,False,group_contained_identical_features
+X_IIOTID,multiclass,SHAT+MI,50,1.0,0.0,5,10,,False,group_contained_identical_features

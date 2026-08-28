@@ -1,0 +1,29 @@
+{
+  "generated_utc": "2026-07-30T15:41:08.658194+00:00",
+  "analysis": "sensitivity",
+  "lock_sha256": "3b005ee5b128f0ab8443edff36e84b1426aa7038cd91f7a6953b51e8fcecd286",
+  "source_lock_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\locked_conflict_sensitivity_configurations.json",
+  "source_integrity_audit_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\audits\\conflict_sensitivity_integrity_summary.json",
+  "mi_configuration_group_count": 8,
+  "seed_count": 5,
+  "seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "mi_fit_scope": "training_only",
+  "new_model_training_performed": false,
+  "new_model_selection_performed": false,
+  "test_predictions_accessed": false,
+  "test_inference_performed": false,
+  "selected_features_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_results\\3b005ee5b128f0ab\\mi_stability\\selected_features_by_seed.csv",
+  "feature_frequency_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_results\\3b005ee5b128f0ab\\mi_stability\\feature_selection_frequency.csv",
+  "pairwise_jaccard_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_results\\3b005ee5b128f0ab\\mi_stability\\pairwise_seed_jaccard.csv",
+  "stability_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_results\\3b005ee5b128f0ab\\mi_stability\\mi_stability_summary.csv",
+  "cross_variant_overlap_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_results\\3b005ee5b128f0ab\\mi_stability\\mi_variant_overlap_by_seed.csv",
+  "manifest_inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_results\\3b005ee5b128f0ab\\mi_stability\\mi_manifest_inventory.csv",
+  "stability_summary_sha256": "8e78e0959867befe313b341638247939b45ab005adfd406263723955e9c3986e",
+  "all_checks_passed": true
+}

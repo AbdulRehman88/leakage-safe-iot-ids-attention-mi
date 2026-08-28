@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-07-30T15:19:15.959905+00:00",
+  "analysis_scope": "conflicting_group_exclusion_sensitivity",
+  "sensitivity_policy": "exclude_conflicting_groups",
+  "sensitivity_lock_sha256": "3b005ee5b128f0ab8443edff36e84b1426aa7038cd91f7a6953b51e8fcecd286",
+  "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "locked_configurations": 28,
+  "locked_seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "expected_runs": 140,
+  "audited_runs": 140,
+  "passed_runs": 140,
+  "failed_runs": 0,
+  "all_passed": true,
+  "retuning_performed": false,
+  "additional_validation_search_performed": false,
+  "test_evaluations_per_run": 1,
+  "test_used_for_selection": false,
+  "sensitivity_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_evaluation\\3b005ee5b128f0ab\\sensitivity_run_summary.csv",
+  "sensitivity_summary_sha256": "bc12720ab52f0a1914ac5905a56044d74b006c0c1d0cde799832896a369bef78",
+  "audit_csv_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\audits\\conflict_sensitivity_integrity_summary.csv"
+}

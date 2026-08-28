@@ -1,0 +1,5 @@
+dataset,input_rows,input_columns,exact_full_duplicate_rows_including_all_copies,exact_full_duplicate_rows_removed_keep_first,post_clean_rows,post_clean_columns,model_feature_columns_before_train_only_filtering,all_empty_columns_removed,rows_with_any_missing_before_cleaning,rows_with_any_missing_after_cleaning,feature_unique_fingerprints,feature_duplicate_fingerprint_groups,rows_in_feature_duplicate_groups,conflicting_label_fingerprint_groups,rows_in_conflicting_label_groups
+CICIDS,9919,77,2880,2488,7431,77,76,0,0,0,7431,0,0,0,0
+Edge,88951,63,0,0,88951,63,61,0,0,0,88951,0,0,0,0
+MQTT,47846,34,31516,27883,19963,34,33,0,0,0,19389,401,975,401,975
+X_IIOTID,423647,66,953,485,423162,66,65,0,0,0,423162,0,0,0,0

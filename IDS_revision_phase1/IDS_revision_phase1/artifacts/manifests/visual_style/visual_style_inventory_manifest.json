@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-07-31T12:47:54.240567+00:00",
+  "analysis_scope": "existing_manuscript_visual_style_inventory",
+  "project_root": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1",
+  "scanned_roots": [
+    "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1",
+    "D:\\Dr_Abdul_Rehman\\IDS_Original"
+  ],
+  "discovered_candidate_count": 15,
+  "successfully_analyzed_count": 15,
+  "failed_analysis_count": 0,
+  "figure_asset_count": 0,
+  "plotting_script_count": 15,
+  "visual_policy": {
+    "preserve_existing_figures": true,
+    "preserve_font_family": true,
+    "preserve_font_sizes": true,
+    "preserve_color_palette": true,
+    "preserve_model_color_mapping": true,
+    "preserve_line_and_marker_styles": true,
+    "preserve_legend_and_panel_layout": true,
+    "redesign_existing_figures": false
+  },
+  "top_non_neutral_colors": [],
+  "top_fonts": [],
+  "top_font_sizes": [],
+  "inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\existing_figure_inventory.csv",
+  "source_candidates_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\visual_style_source_candidates.csv",
+  "palette_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\visual_palette_summary.csv",
+  "palette_detail_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\visual_palette_by_source.csv",
+  "font_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\visual_font_summary.csv",
+  "font_size_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\visual_font_size_summary.csv",
+  "style_reference_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\matplotlib_style_references.csv",
+  "failure_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\visual_style\\visual_style_analysis_failures.csv",
+  "all_existing_files_unchanged": true,
+  "new_figures_generated": false,
+  "all_checks_passed": true
+}

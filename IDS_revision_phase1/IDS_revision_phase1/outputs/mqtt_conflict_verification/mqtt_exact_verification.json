@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-07-22T05:24:31.666734+00:00",
+  "dataset_file": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\MQTT_IOT_IDS2020.csv",
+  "dataset_sha256": "80fd3ad4a3c4a95bd239150b1aef2bc457b86dd5dcdc468413e46b9548da9da4",
+  "input_rows": 47846,
+  "exact_full_rows_removed": 27883,
+  "post_clean_rows": 19963,
+  "feature_columns_used_for_equality": 33,
+  "unique_feature_fingerprints": 19389,
+  "feature_duplicate_groups": 401,
+  "rows_in_feature_duplicate_groups": 975,
+  "multiclass_conflicting_groups": 401,
+  "rows_in_multiclass_conflicting_groups": 975,
+  "binary_conflicting_groups": 40,
+  "rows_in_binary_conflicting_groups": 167,
+  "all_duplicate_fingerprint_groups_exactly_verified": true,
+  "hash_collision_groups": 0
+}

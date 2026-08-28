@@ -1,0 +1,249 @@
+analysis,dataset,task_mode,model_name,split_policy,total_features,effective_k,feature_name,selected_seed_count,selection_frequency,selected_seeds,selected_in_all_seeds
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,arp.dst.proto_ipv4,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,arp.hw.size,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,arp.opcode,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,arp.src.proto_ipv4,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,dns.qry.name,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,dns.qry.name.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,dns.qry.qu,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,dns.qry.type,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,dns.retransmission,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,dns.retransmit_request,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,dns.retransmit_request_in,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,http.content_length,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,http.file_data,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,http.referer,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,http.request.method,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,http.request.version,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,http.response,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,http.tls_port,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,icmp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,icmp.seq_le,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,icmp.transmit_timestamp,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,icmp.unused,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mbtcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mbtcp.trans_id,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mbtcp.unit_id,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.conack.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.conflag.cleansess,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.conflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.hdrflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.msg,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.msg_decoded_as,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.msgtype,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.proto_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.protoname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.topic,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.topic_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,mqtt.ver,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.ack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.ack_raw,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.connection.fin,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.connection.rst,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.connection.syn,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.connection.synack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.dstport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.flags.ack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.seq,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,tcp.srcport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,udp.port,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,udp.stream,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+CA+MI,exclude_conflicting_groups,54,54,udp.time_delta,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,arp.dst.proto_ipv4,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,arp.hw.size,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,arp.opcode,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,arp.src.proto_ipv4,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,dns.qry.name,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,dns.qry.name.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,dns.retransmission,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,http.content_length,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,http.file_data,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,http.referer,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,http.request.method,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,http.request.version,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,http.response,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,icmp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,icmp.seq_le,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.conack.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.conflag.cleansess,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.conflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.hdrflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.msg,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.msgtype,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.proto_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.protoname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.topic,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.topic_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.ver,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.ack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.ack_raw,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.connection.fin,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.connection.rst,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.connection.syn,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.connection.synack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.dstport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.flags.ack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.seq,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,tcp.srcport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,udp.port,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,udp.stream,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,udp.time_delta,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,dns.qry.type,4,0.8,"[42, 2024, 3407, 7777]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,icmp.transmit_timestamp,4,0.8,"[42, 2024, 3407, 7777]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,icmp.unused,4,0.8,"[42, 123, 2024, 7777]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mbtcp.trans_id,4,0.8,"[42, 123, 3407, 7777]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mbtcp.unit_id,4,0.8,"[42, 123, 2024, 3407]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,dns.qry.qu,3,0.6,"[2024, 3407, 7777]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,dns.retransmit_request_in,3,0.6,"[42, 123, 3407]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,http.tls_port,3,0.6,"[123, 2024, 7777]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mbtcp.len,3,0.6,"[123, 2024, 3407]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,dns.retransmit_request,2,0.4,"[42, 7777]",False
+sensitivity,Edge,binary,SHAT+MI,exclude_conflicting_groups,54,50,mqtt.msg_decoded_as,1,0.2,[123],False
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,icmp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.ack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.ack_raw,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.dstport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.seq,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,tcp.srcport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,udp.stream,4,0.8,"[42, 2024, 3407, 7777]",False
+sensitivity,Edge,multiclass,SHAT+CA+MI,exclude_conflicting_groups,54,10,icmp.seq_le,1,0.2,[123],False
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,icmp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.ack,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.ack_raw,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.checksum,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.dstport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.seq,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,tcp.srcport,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,udp.stream,4,0.8,"[42, 2024, 3407, 7777]",False
+sensitivity,Edge,multiclass,SHAT+MI,exclude_conflicting_groups,54,10,icmp.seq_le,1,0.2,[123],False
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conack.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conack.flags.reserved,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conack.flags.sp,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conack.val,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflag.cleansess,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflag.passwd,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflag.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflag.reserved,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflag.retain,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflag.uname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflag.willflag,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.conflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.dupflag,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.hdrflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.kalive,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.msgid,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.msgtype,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.proto_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.protoname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.retain,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.sub.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.suback.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.ver,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.willmsg,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.willmsg_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.willtopic,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,mqtt.willtopic_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+CA+MI,exclude_conflicting_groups,32,32,tcp.time_delta,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conack.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conack.flags.reserved,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conack.flags.sp,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflag.cleansess,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflag.passwd,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflag.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflag.reserved,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflag.retain,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflag.uname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflag.willflag,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.dupflag,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.hdrflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.kalive,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.msgid,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.msgtype,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.proto_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.protoname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.suback.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.ver,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.willtopic_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,tcp.time_delta,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.conack.val,4,0.8,"[42, 123, 3407, 7777]",False
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.retain,4,0.8,"[42, 123, 2024, 7777]",False
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.sub.qos,4,0.8,"[42, 123, 3407, 7777]",False
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.willmsg,4,0.8,"[123, 2024, 3407, 7777]",False
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.willtopic,3,0.6,"[42, 2024, 3407]",False
+sensitivity,MQTT,binary,SHAT+MI,exclude_conflicting_groups,32,30,mqtt.willmsg_len,1,0.2,[2024],False
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.conack.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.conack.val,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.conflag.cleansess,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.conflag.passwd,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.conflag.uname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.conflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.dupflag,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.hdrflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.kalive,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.msgid,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.msgtype,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.proto_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.protoname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.ver,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,tcp.time_delta,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.retain,3,0.6,"[42, 123, 3407]",False
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.conflag.retain,1,0.2,[2024],False
+sensitivity,MQTT,multiclass,SHAT+CA+MI,exclude_conflicting_groups,32,20,mqtt.willmsg_len,1,0.2,[7777],False
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conack.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conack.flags.reserved,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conack.flags.sp,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conack.val,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflag.cleansess,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflag.passwd,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflag.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflag.reserved,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflag.retain,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflag.uname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflag.willflag,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.conflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.dupflag,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.hdrflags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.kalive,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.msgid,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.msgtype,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.proto_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.protoname,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.retain,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.sub.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.suback.qos,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.ver,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.willmsg,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.willmsg_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.willtopic,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,mqtt.willtopic_len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,tcp.flags,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,tcp.len,5,1.0,"[42, 123, 2024, 3407, 7777]",True
+sensitivity,MQTT,multiclass,SHAT+MI,exclude_conflicting_groups,32,32,tcp.time_delta,5,1.0,"[42, 123, 2024, 3407, 7777]",True

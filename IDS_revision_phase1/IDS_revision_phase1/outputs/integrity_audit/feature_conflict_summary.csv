@@ -1,0 +1,5 @@
+dataset,feature_unique_fingerprints,feature_duplicate_fingerprint_groups,rows_in_feature_duplicate_groups,conflicting_label_fingerprint_groups,rows_in_conflicting_label_groups
+CICIDS,7431,0,0,0,0
+Edge,88951,0,0,0,0
+MQTT,19389,401,975,401,975
+X_IIOTID,423162,0,0,0,0

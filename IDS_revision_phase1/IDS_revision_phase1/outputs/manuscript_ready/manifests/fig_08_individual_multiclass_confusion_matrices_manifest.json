@@ -1,0 +1,135 @@
+{
+  "generated_utc": "2026-08-01T12:05:43.262131+00:00",
+  "figure_identity": "individual_five_seed_multiclass_confusion_matrices",
+  "dataset_count": 4,
+  "aggregation": "row-normalize each seed-specific confusion matrix independently, then compute the cell-wise mean across five seeds",
+  "training_performed": false,
+  "retuning_performed": false,
+  "new_test_inference_performed": false,
+  "publication_dpi": 600,
+  "outputs": {
+    "CICIDS": {
+      "selected_model": "RandomForest",
+      "class_count": 7,
+      "internal_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "display_labels": [
+        "Class 1",
+        "Class 2",
+        "Class 3",
+        "Class 4",
+        "Class 5",
+        "Class 6",
+        "Class 7"
+      ],
+      "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08a_cicids_multiclass_confusion_matrix.png",
+      "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08a_cicids_multiclass_confusion_matrix.pdf",
+      "png_width": 5802,
+      "png_height": 5229,
+      "png_dpi_x": 599.9988,
+      "png_dpi_y": 599.9988,
+      "png_sha256": "ad08bdf3e205fb8149b55d2bf73b13c601d36d50eca3fee8494678519555c219",
+      "pdf_sha256": "16494bbe2f37752b77c2615520a873f29404c3727b9bfbc24e7a3a54215fc839"
+    },
+    "Edge": {
+      "selected_model": "XGBoost",
+      "class_count": 9,
+      "internal_labels": [
+        "Normal",
+        "Backdoor",
+        "DDoS_HTTP",
+        "DDoS_ICMP",
+        "DDoS_TCP",
+        "DDoS_UDP",
+        "Port_Scanning",
+        "SQL_injection",
+        "XSS"
+      ],
+      "display_labels": [
+        "Normal",
+        "Backdoor",
+        "DDoS-HTTP",
+        "DDoS-ICMP",
+        "DDoS-TCP",
+        "DDoS-UDP",
+        "Port\nScanning",
+        "SQL\nInjection",
+        "XSS"
+      ],
+      "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08b_edge_iiotset_multiclass_confusion_matrix.png",
+      "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08b_edge_iiotset_multiclass_confusion_matrix.pdf",
+      "png_width": 6227,
+      "png_height": 5529,
+      "png_dpi_x": 599.9988,
+      "png_dpi_y": 599.9988,
+      "png_sha256": "cff93770e4fd9ff209313499eb2868f81233312d8f1031f149bfaf3f72cf670e",
+      "pdf_sha256": "93dd16c0b11e453563f186daf298344f1b8fde86845e007fcb21fc4d7b3d3e87"
+    },
+    "MQTT": {
+      "selected_model": "XGBoost",
+      "class_count": 5,
+      "internal_labels": [
+        "Benign",
+        "bruteforce",
+        "Scan_A",
+        "Scan_sU",
+        "Sparta"
+      ],
+      "display_labels": [
+        "Benign",
+        "Brute force",
+        "Scan A",
+        "Scan sU",
+        "Sparta"
+      ],
+      "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08c_mqtt_iot_ids2020_multiclass_confusion_matrix.png",
+      "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08c_mqtt_iot_ids2020_multiclass_confusion_matrix.pdf",
+      "png_width": 5895,
+      "png_height": 5229,
+      "png_dpi_x": 599.9988,
+      "png_dpi_y": 599.9988,
+      "png_sha256": "e5f69b3deeeaa20c07470bf1bcfea6b84aeffaf0ace291b26483e970b8f4ed9a",
+      "pdf_sha256": "4b77f18091b745345d18b62933eb33db925c2666001986dd983ccfd4931da29c"
+    },
+    "X_IIOTID": {
+      "selected_model": "XGBoost",
+      "class_count": 8,
+      "internal_labels": [
+        "Normal",
+        "BruteForce",
+        "C&C",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "RDOS",
+        "Scanning_vulnerability"
+      ],
+      "display_labels": [
+        "Normal",
+        "Brute force",
+        "C&C",
+        "False data\ninjection",
+        "Generic\nscanning",
+        "MQTT cloud broker\nsubscription",
+        "RDOS",
+        "Scanning\nvulnerability"
+      ],
+      "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08d_x_iiotid_multiclass_confusion_matrix.png",
+      "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08d_x_iiotid_multiclass_confusion_matrix.pdf",
+      "png_width": 6275,
+      "png_height": 5529,
+      "png_dpi_x": 599.9988,
+      "png_dpi_y": 599.9988,
+      "png_sha256": "197a197c2a4957f81922cc584aaad8753542fbcf8c28c98f3ac8c190c4e7bb07",
+      "pdf_sha256": "d8bcc4af4e3d034253e702b9e153088843a5e256f0cacf42c4f666e0b0b9b8bf"
+    }
+  },
+  "all_checks_passed": true
+}

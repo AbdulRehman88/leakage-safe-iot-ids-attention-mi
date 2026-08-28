@@ -1,0 +1,17 @@
+analysis,dataset,task_mode,model_name,split_policy,total_features,effective_k,seed_count,pairwise_comparison_count,pairwise_jaccard_mean,pairwise_jaccard_std,pairwise_jaccard_minimum,pairwise_jaccard_maximum,intersection_all_seeds_size,union_all_seeds_size,intersection_fraction_of_k,features_selected_all_seeds,features_selected_at_least_four_seeds,features_selected_once
+primary,CICIDS,binary,SHAT+CA+MI,group_contained_identical_features,76,76,5,10,1.0,0.0,1.0,1.0,76,76,1.0,76,76,0
+primary,CICIDS,binary,SHAT+MI,group_contained_identical_features,76,76,5,10,1.0,0.0,1.0,1.0,76,76,1.0,76,76,0
+primary,CICIDS,multiclass,SHAT+CA+MI,group_contained_identical_features,76,76,5,10,1.0,0.0,1.0,1.0,76,76,1.0,76,76,0
+primary,CICIDS,multiclass,SHAT+MI,group_contained_identical_features,76,50,5,10,0.9725490196078432,0.01894297613880971,0.9607843137254902,1.0,48,51,0.96,48,50,0
+primary,Edge,binary,SHAT+CA+MI,group_contained_identical_features,54,54,5,10,1.0,0.0,1.0,1.0,54,54,1.0,54,54,0
+primary,Edge,binary,SHAT+MI,group_contained_identical_features,54,50,5,10,0.8838438455530575,0.035882211312381694,0.8518518518518519,0.9607843137254902,42,54,0.84,42,47,0
+primary,Edge,multiclass,SHAT+CA+MI,group_contained_identical_features,54,10,5,10,1.0,0.0,1.0,1.0,10,10,1.0,10,10,0
+primary,Edge,multiclass,SHAT+MI,group_contained_identical_features,54,10,5,10,1.0,0.0,1.0,1.0,10,10,1.0,10,10,0
+primary,MQTT,binary,SHAT+CA+MI,group_contained_identical_features,32,32,5,10,1.0,0.0,1.0,1.0,32,32,1.0,32,32,0
+primary,MQTT,binary,SHAT+MI,group_contained_identical_features,32,30,5,10,0.9366935483870968,0.05104165560604976,0.875,1.0,28,32,0.9333333333333333,28,29,1
+primary,MQTT,multiclass,SHAT+CA+MI,group_contained_identical_features,32,20,5,10,0.9142857142857143,0.03011693009684171,0.9047619047619048,1.0,19,23,0.95,19,19,3
+primary,MQTT,multiclass,SHAT+MI,group_contained_identical_features,32,32,5,10,1.0,0.0,1.0,1.0,32,32,1.0,32,32,0
+primary,X_IIOTID,binary,SHAT+CA+MI,group_contained_identical_features,61,50,5,10,1.0,0.0,1.0,1.0,50,50,1.0,50,50,0
+primary,X_IIOTID,binary,SHAT+MI,group_contained_identical_features,61,50,5,10,1.0,0.0,1.0,1.0,50,50,1.0,50,50,0
+primary,X_IIOTID,multiclass,SHAT+CA+MI,group_contained_identical_features,61,50,5,10,1.0,0.0,1.0,1.0,50,50,1.0,50,50,0
+primary,X_IIOTID,multiclass,SHAT+MI,group_contained_identical_features,61,50,5,10,1.0,0.0,1.0,1.0,50,50,1.0,50,50,0

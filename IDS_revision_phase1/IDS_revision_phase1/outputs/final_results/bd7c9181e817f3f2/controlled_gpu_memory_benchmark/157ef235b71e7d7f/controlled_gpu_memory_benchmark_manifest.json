@@ -1,0 +1,100 @@
+{
+  "generated_utc": "2026-08-21T14:47:58.683526+00:00",
+  "status": "completed",
+  "schema_version": 1,
+  "lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "benchmark_id": "157ef235b71e7d7f",
+  "benchmark_settings": {
+    "schema_version": 1,
+    "benchmark_type": "controlled_gpu_latency_and_peak_memory_extension",
+    "primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+    "batch_sizes": [
+      1,
+      256
+    ],
+    "warmup_iterations": 5,
+    "gpu_timed_repetitions": 30,
+    "memory_repetitions": 30,
+    "cpu_memory_sample_interval_ms": 1.0,
+    "input_distribution": "deterministic_uniform_0_1_float32",
+    "input_seed_namespace": "controlled_extended_efficiency_v1",
+    "gpu_enabled": true,
+    "cpu_memory_enabled": true,
+    "gpu_index": 0,
+    "gpu_device_name": "NVIDIA GeForce RTX 3090 Ti",
+    "gpu_model_families": [
+      "neural"
+    ],
+    "cpu_memory_model_families": [
+      "neural",
+      "classical"
+    ],
+    "host_to_device_transfer_timed": false,
+    "input_conversion_timed": false,
+    "preprocessing_timed": false,
+    "feature_extraction_timed": false,
+    "disk_io_timed": false,
+    "model_call_only": true,
+    "training_performed": false,
+    "retuning_performed": false,
+    "test_data_accessed": false,
+    "test_predictions_accessed": false,
+    "test_metrics_accessed": false,
+    "test_inference_performed": false,
+    "synthetic_input_only": true,
+    "scope": {
+      "dataset_filter": null,
+      "task_filter": null,
+      "model_filter": null,
+      "seed_filter": null
+    }
+  },
+  "full_unfiltered_scope": true,
+  "selected_configuration_count": 56,
+  "selected_seed_count": 5,
+  "selected_batch_sizes": [
+    1,
+    256
+  ],
+  "gpu_device": {
+    "gpu_index": 0,
+    "device_name": "NVIDIA GeForce RTX 3090 Ti",
+    "total_memory_bytes": 25756696576,
+    "total_memory_mib": 24563.5,
+    "compute_capability_major": 8,
+    "compute_capability_minor": 6,
+    "torch_version": "2.5.1+cu121",
+    "torch_cuda_runtime": "12.1",
+    "cudnn_version": 90100
+  },
+  "gpu_model_artifacts": 200,
+  "gpu_batch_summary_rows": 400,
+  "gpu_repeat_rows": 12000,
+  "cpu_memory_rows": 560,
+  "expected_full_gpu_model_artifacts": 200,
+  "expected_full_gpu_batch_rows": 400,
+  "expected_full_gpu_repeat_rows": 12000,
+  "expected_full_cpu_memory_rows": 560,
+  "training_performed": false,
+  "retuning_performed": false,
+  "test_data_accessed": false,
+  "test_predictions_accessed": false,
+  "test_metrics_accessed": false,
+  "test_inference_performed": false,
+  "synthetic_input_only": true,
+  "classical_gpu_benchmark_performed": false,
+  "classical_gpu_benchmark_rationale": "The evaluated Random Forest and XGBoost artifacts are the locked CPU-oriented classical implementations loaded from joblib. No alternative GPU implementation is substituted solely for the efficiency extension. GPU latency/throughput/CUDA-memory evidence is therefore restricted to the five evaluated PyTorch neural model families, while CPU working-set memory covers all seven model families.",
+  "cpu_memory_interpretation": "Each CPU model/batch condition is measured in a fresh isolated Python process. The primary CPU memory quantity is the observed process RSS peak during a repeated model-call inference window after warmup; baseline RSS and the process lifetime peak working set are also retained.",
+  "gpu_memory_interpretation": "CUDA peak allocated and reserved memory are measured after the locked model and deterministic synthetic input are resident on the selected GPU. Peak counters are reset immediately before a repeated inference window. Host-to-device input transfer is not timed.",
+  "generated_paths": {
+    "gpu_repeats_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\gpu_latency_repeats.csv",
+    "gpu_seed_batch_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\gpu_seed_batch_summary.csv",
+    "gpu_aggregate_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\gpu_five_seed_aggregate.csv",
+    "gpu_fastest_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\gpu_fastest_neural_by_task_and_batch.csv",
+    "gpu_lowest_memory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\gpu_lowest_peak_memory_neural_by_task_and_batch.csv",
+    "cpu_memory_seed_batch_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\cpu_memory_seed_batch_summary.csv",
+    "cpu_memory_aggregate_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\cpu_memory_five_seed_aggregate.csv",
+    "cpu_lowest_memory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\controlled_gpu_memory_benchmark\\157ef235b71e7d7f\\cpu_lowest_observed_peak_memory_by_task_and_batch.csv"
+  },
+  "all_checks_passed": true
+}

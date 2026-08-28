@@ -1,0 +1,197 @@
+{
+  "project": {
+    "name": "Leakage-Controlled-IoT-IIoT-IDS",
+    "paper_id": "IoT-68481-2026",
+    "revision_version": "2.0.0",
+    "python_required": "3.11",
+    "seeds": [
+      42,
+      123,
+      2024,
+      3407,
+      7777
+    ],
+    "device": "cuda",
+    "deterministic": true
+  },
+  "paths": {
+    "data_dir": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper",
+    "legacy_project_dir": "D:\\Dr_Abdul_Rehman\\IDS_Original",
+    "output_dir": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs",
+    "artifact_dir": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts",
+    "log_dir": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\logs"
+  },
+  "datasets": {
+    "CICIDS": {
+      "file": "CICIDS.csv",
+      "sha256": "506ba82539eef380c4b687be70210d77a969ad91add1883f39637bd9ad85328c",
+      "label_column": "Label",
+      "normal_labels": [
+        1
+      ],
+      "resolved_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\CICIDS.csv"
+    },
+    "Edge": {
+      "file": "Edge_Dataset.csv",
+      "sha256": "e7921b8df1acc7db7c179000a8b9d893741ab3efe14576d3d5be516c45ea2539",
+      "label_column": "Attack_type",
+      "secondary_label_columns": [
+        "Attack_label"
+      ],
+      "normal_labels": [
+        "Normal"
+      ],
+      "resolved_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\Edge_Dataset.csv"
+    },
+    "MQTT": {
+      "file": "MQTT_IOT_IDS2020.csv",
+      "sha256": "80fd3ad4a3c4a95bd239150b1aef2bc457b86dd5dcdc468413e46b9548da9da4",
+      "label_column": "target",
+      "normal_labels": [
+        "Benign"
+      ],
+      "primary_split_policy": "group_contained_feature_fingerprint",
+      "sensitivity_policy": "exclude_conflicting_feature_groups",
+      "resolved_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\MQTT_IOT_IDS2020.csv"
+    },
+    "X_IIOTID": {
+      "file": "X-IIOTID dataset.csv",
+      "sha256": "619278b247e17966c6fd4d11cb17ca4702e04c321309bd19f271f6f5a6d15123",
+      "label_column": "class1",
+      "secondary_label_columns": [
+        "class2",
+        "class3"
+      ],
+      "normal_labels": [
+        "Normal"
+      ],
+      "resolved_path": "D:\\Dr_Abdul_Rehman\\Dr. Vijay IDS paper\\Dr. Vijay IDS paper\\X-IIOTID dataset.csv"
+    }
+  },
+  "tasks": [
+    "binary",
+    "multiclass"
+  ],
+  "splitting": {
+    "train_fraction": 0.7,
+    "validation_fraction": 0.1,
+    "test_fraction": 0.2,
+    "stratified": true,
+    "save_indices": true,
+    "primary_policy": "group_contained_identical_features",
+    "mqtt_sensitivity_policy": "exclude_conflicting_feature_groups",
+    "test_used_for_selection": false
+  },
+  "preprocessing": {
+    "remove_exact_full_row_duplicates": true,
+    "convert_infinity_to_missing": true,
+    "drop_all_missing_columns": true,
+    "numeric_imputation": "median",
+    "categorical_imputation": "most_frequent",
+    "categorical_encoding": "ordinal",
+    "unknown_category_value": -1,
+    "scaling": "minmax",
+    "drop_high_cardinality_text": true,
+    "max_categorical_unique": 100,
+    "high_cardinality_ratio": 0.5,
+    "fit_on_training_only": true
+  },
+  "models": {
+    "neural_variants": [
+      "MLP",
+      "SHAT",
+      "SHAT_MI",
+      "SHAT_CA",
+      "SHAT_CA_MI"
+    ],
+    "tree_baselines": [
+      "RandomForest",
+      "XGBoost"
+    ],
+    "batch_size": 128,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "default_hidden_dim": 64,
+    "num_workers": 0,
+    "early_stopping": {
+      "metric": "validation_loss",
+      "patience": 10,
+      "min_delta": 0.0001,
+      "restore_best_checkpoint": true
+    }
+  },
+  "ablations": {
+    "architecture": {
+      "hidden_dim": 64,
+      "mi_top_k": 50
+    },
+    "mi_top_k_values": [
+      10,
+      20,
+      30,
+      50,
+      100
+    ],
+    "hidden_dim_values": [
+      16,
+      32,
+      64,
+      128
+    ]
+  },
+  "selection": {
+    "metric": "validation_macro_f1",
+    "maximize": true,
+    "tie_breakers": [
+      "lower_parameter_count",
+      "lower_effective_feature_count",
+      "lexicographic_configuration_name"
+    ],
+    "evaluate_test_once_after_selection": true,
+    "save_selection_log": true
+  },
+  "metrics": {
+    "primary": "macro_f1",
+    "additional": [
+      "accuracy",
+      "balanced_accuracy",
+      "macro_precision",
+      "macro_recall",
+      "weighted_f1",
+      "roc_auc"
+    ],
+    "save_predictions": true,
+    "save_confusion_matrices": true,
+    "save_classification_reports": true
+  },
+  "profiling": {
+    "batch_sizes": [
+      1,
+      32,
+      128
+    ],
+    "warmup_iterations": 100,
+    "timed_iterations": 1000,
+    "report_mean_median_p95": true,
+    "measure_throughput": true,
+    "measure_peak_memory": true,
+    "measure_serialized_model_size": true
+  },
+  "reproducibility": {
+    "save_dataset_manifest": true,
+    "save_environment_manifest": true,
+    "save_split_registry": true,
+    "save_preprocessors": true,
+    "save_mi_scores_and_rankings": true,
+    "save_checkpoints": true,
+    "save_per_seed_outputs": true,
+    "preserve_legacy_outputs": true
+  },
+  "_meta": {
+    "project_root": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1",
+    "config_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\configs\\config.local.yaml",
+    "config_sha256": "c36998677a60b257398ae988021931427a6b0c054f785a5415d210dcdcd5eece"
+  }
+}

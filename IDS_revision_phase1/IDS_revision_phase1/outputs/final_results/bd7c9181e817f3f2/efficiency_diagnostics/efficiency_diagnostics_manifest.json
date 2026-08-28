@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-07-31T06:20:08.112090+00:00",
+  "analysis_scope": "existing_final_artifact_efficiency_diagnostics",
+  "lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "source_final_summary": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_evaluation\\bd7c9181e817f3f2\\final_run_summary.csv",
+  "source_final_summary_sha256": "4b499c8ee799758d4ef1e927f217df422af60fdd0c452bcc15ead527ac7b8e47",
+  "source_integrity_audit": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\audits\\final_evaluation_integrity_summary.json",
+  "run_count": 280,
+  "aggregate_group_count": 56,
+  "devices_by_model_family": {
+    "classical": [
+      "cpu"
+    ],
+    "neural": [
+      "cuda"
+    ]
+  },
+  "direct_cross_family_latency_comparison_safe": false,
+  "runtime_definition": "Model prediction time on already transformed held-out features; preprocessing, disk I/O, and feature extraction are excluded.",
+  "latency_interpretation": "Observed throughput is descriptive only because neural and classical models used different devices and prediction execution paths. It is not a hardware-controlled latency benchmark.",
+  "model_size_interpretation": "Serialized artifact size is a storage proxy. Neural checkpoints and compressed classical joblib artifacts use different serialization formats.",
+  "new_training_performed": false,
+  "new_inference_performed": false,
+  "test_predictions_accessed": false,
+  "test_metrics_used_for_selection": false,
+  "efficiency_by_seed_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\efficiency_diagnostics\\efficiency_by_seed.csv",
+  "aggregate_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\efficiency_diagnostics\\efficiency_five_seed_aggregate.csv",
+  "compact_table_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\efficiency_diagnostics\\manuscript_efficiency_table.csv",
+  "matched_parameter_overhead_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\efficiency_diagnostics\\matched_parameter_overhead.csv",
+  "candidate_inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\efficiency_diagnostics\\candidate_summary_inventory.csv",
+  "all_checks_passed": true
+}

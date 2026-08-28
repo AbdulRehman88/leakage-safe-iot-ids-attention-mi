@@ -1,0 +1,38 @@
+[
+  {
+    "dataset": "CICIDS",
+    "candidate_feature_count": 76,
+    "stable_removed_schema": true,
+    "stable_kept_schema": true,
+    "removed_in_every_split": "",
+    "removed_in_any_split": "",
+    "stable_final_feature_count": 76
+  },
+  {
+    "dataset": "Edge",
+    "candidate_feature_count": 61,
+    "stable_removed_schema": true,
+    "stable_kept_schema": true,
+    "removed_in_every_split": "frame.time | http.request.full_uri | http.request.uri.query | ip.dst_host | ip.src_host | tcp.options | tcp.payload",
+    "removed_in_any_split": "frame.time | http.request.full_uri | http.request.uri.query | ip.dst_host | ip.src_host | tcp.options | tcp.payload",
+    "stable_final_feature_count": 54
+  },
+  {
+    "dataset": "MQTT",
+    "candidate_feature_count": 33,
+    "stable_removed_schema": true,
+    "stable_kept_schema": true,
+    "removed_in_every_split": "mqtt.msg",
+    "removed_in_any_split": "mqtt.msg",
+    "stable_final_feature_count": 32
+  },
+  {
+    "dataset": "X_IIOTID",
+    "candidate_feature_count": 65,
+    "stable_removed_schema": true,
+    "stable_kept_schema": true,
+    "removed_in_every_split": "Avg_ideal_time | Avg_iowait_time | Avg_kbmemused | Avg_ldavg_1 | Avg_nice_time | Avg_num_Proc/s | Avg_num_cswch/s | Avg_rtps | Avg_system_time | Avg_tps | Avg_user_time | Avg_wtps | Des_bytes | Des_bytes_ratio | Des_ip_bytes | Des_pkts | Des_pkts_ratio | Duration | Scr_bytes | Scr_bytes_ratio | Scr_ip_bytes | Scr_packts_ratio | Scr_pkts | Std_ideal_time | Std_iowait_time | Std_kbmemused | Std_ldavg_1 | Std_nice_time | Std_num_proc/s | Std_rtps | Std_system_time | Std_tps | Std_user_time | Std_wtps | byte_rate | paket_rate | std_num_cswch/s | total_bytes | total_packet",
+    "removed_in_any_split": "Avg_ideal_time | Avg_iowait_time | Avg_kbmemused | Avg_ldavg_1 | Avg_nice_time | Avg_num_Proc/s | Avg_num_cswch/s | Avg_rtps | Avg_system_time | Avg_tps | Avg_user_time | Avg_wtps | Des_bytes | Des_bytes_ratio | Des_ip_bytes | Des_pkts | Des_pkts_ratio | Duration | Scr_bytes | Scr_bytes_ratio | Scr_ip_bytes | Scr_packts_ratio | Scr_pkts | Std_ideal_time | Std_iowait_time | Std_kbmemused | Std_ldavg_1 | Std_nice_time | Std_num_proc/s | Std_rtps | Std_system_time | Std_tps | Std_user_time | Std_wtps | byte_rate | paket_rate | std_num_cswch/s | total_bytes | total_packet",
+    "stable_final_feature_count": 26
+  }
+]

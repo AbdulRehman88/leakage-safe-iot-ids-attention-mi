@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-07-29T06:17:07.719560+00:00",
+  "dataset": "MQTT",
+  "task_mode": "multiclass",
+  "development_seed": 42,
+  "policy": "group_contained_identical_features",
+  "candidate_count": 44,
+  "completed_in_this_run": 44,
+  "skipped_completed": 0,
+  "failed": 0,
+  "summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\validation_search\\neural\\group_contained_identical_features\\MQTT\\multiclass\\development_seed_42\\candidate_summary.csv",
+  "test_metrics_computed": false
+}

@@ -1,0 +1,98 @@
+{
+  "generated_utc": "2026-08-01T12:05:52.646786+00:00",
+  "figure_identity": "five_seed_multiclass_confusion_matrices",
+  "primary_configuration_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "publication_style_lock_sha256": "0e7750437e69ea304aaf6e6e99635d29b4d2b32fb8d83688e40ce6322a9da36a",
+  "aggregate_result_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\five_seed_aggregate.csv",
+  "aggregate_result_sha256": "1d85f02a992d6e1b24dc13c4713cd1b29bed08168dfa5ee8317779199c7bacf9",
+  "run_index_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\efficiency_diagnostics\\efficiency_by_seed.csv",
+  "run_index_sha256": "28364835645f30beb3ccc806f449d5ed69b3e85f9e45588c1c9155dbdce569e1",
+  "selected_models": {
+    "CICIDS": "RandomForest",
+    "Edge": "XGBoost",
+    "MQTT": "XGBoost",
+    "X_IIOTID": "XGBoost"
+  },
+  "selected_model_basis": "highest locked five-seed mean test Macro-F1 within each dataset's complete evaluated model set; reporting choice only, with no retuning",
+  "aggregation": "row-normalize each seed-specific confusion matrix independently, then compute the cell-wise mean across five seeds",
+  "dataset_summary": {
+    "CICIDS": {
+      "selected_model": "RandomForest",
+      "class_count": 7,
+      "class_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "seed_count": 5
+    },
+    "Edge": {
+      "selected_model": "XGBoost",
+      "class_count": 9,
+      "class_labels": [
+        "Normal",
+        "Backdoor",
+        "DDoS_HTTP",
+        "DDoS_ICMP",
+        "DDoS_TCP",
+        "DDoS_UDP",
+        "Port_Scanning",
+        "SQL_injection",
+        "XSS"
+      ],
+      "seed_count": 5
+    },
+    "MQTT": {
+      "selected_model": "XGBoost",
+      "class_count": 5,
+      "class_labels": [
+        "Benign",
+        "bruteforce",
+        "Scan_A",
+        "Scan_sU",
+        "Sparta"
+      ],
+      "seed_count": 5
+    },
+    "X_IIOTID": {
+      "selected_model": "XGBoost",
+      "class_count": 8,
+      "class_labels": [
+        "Normal",
+        "BruteForce",
+        "C&C",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "RDOS",
+        "Scanning_vulnerability"
+      ],
+      "seed_count": 5
+    }
+  },
+  "artifact_inventory_rows": 20,
+  "source_data_rows": 219,
+  "training_performed": false,
+  "retuning_performed": false,
+  "new_test_inference_performed": false,
+  "stored_test_predictions_or_confusion_matrices_accessed": true,
+  "test_artifacts_used_for_configuration_selection": false,
+  "font_family": "Times New Roman",
+  "publication_dpi": 600,
+  "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08_multiclass_confusion_matrices.png",
+  "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_08_multiclass_confusion_matrices.pdf",
+  "source_data_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_08_multiclass_confusion_matrices_source.csv",
+  "selected_models_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_08_selected_multiclass_models.csv",
+  "artifact_inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_08_confusion_artifact_inventory.csv",
+  "png_width": 12040,
+  "png_height": 9199,
+  "png_dpi_x": 599.9988,
+  "png_dpi_y": 599.9988,
+  "png_sha256": "9dedf230e26e26ec44d6dbd5cc694fa3cd88ac4330581603a2b0bd8b8e4ffdd5",
+  "pdf_sha256": "bdcc93259ba8f68272622815f124a02468ca91916a339ae341d1000270b78abe",
+  "all_checks_passed": true
+}

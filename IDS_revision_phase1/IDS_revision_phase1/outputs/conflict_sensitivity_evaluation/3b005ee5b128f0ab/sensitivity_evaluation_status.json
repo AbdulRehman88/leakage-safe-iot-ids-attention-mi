@@ -1,0 +1,11 @@
+{
+  "updated_utc": "2026-07-30T09:04:04.193393+00:00",
+  "analysis_scope": "conflicting_group_exclusion_sensitivity",
+  "lock_sha256": "3b005ee5b128f0ab8443edff36e84b1426aa7038cd91f7a6953b51e8fcecd286",
+  "selected_jobs": 140,
+  "completed_now": 139,
+  "skipped_existing": 1,
+  "failed": 0,
+  "retuning_performed": false,
+  "summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\conflict_sensitivity_evaluation\\3b005ee5b128f0ab\\sensitivity_run_summary.csv"
+}

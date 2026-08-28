@@ -1,0 +1,402 @@
+feature_fingerprint,row_count,exact_feature_equality_verified,multiclass_unique_labels,multiclass_labels,multiclass_label_counts,binary_unique_labels,binary_label_counts,multiclass_conflict,binary_conflict,clean_row_ids,source_row_ids
+009c46e94618b6828b16b07b819f79a9,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,973 | 9773 | 10160,1773 | 33062 | 34039
+02fbc303597d4e41321d3c9fb131b736,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,1653 | 5286 | 7791 | 10354 | 11308,3506 | 14555 | 26506 | 34304 | 35919
+03a0802d8a44c76ed4a4ed6507feb7ed,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2068 | 10103,4802 | 33966
+03a4a246f44dfb8e2ec32e8fd11f75d5,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,210 | 7627 | 9933 | 11493,293 | 26070 | 33760 | 36164
+03b7d3e6d5ff2298434cbf91a021ce97,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1501 | 8317,3102 | 27629
+03bb3aa9d2699fea91af281ae5c67661,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,515 | 10335,812 | 34276
+05066fa8ef0eace66e6097a5efe7ae7d,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,140 | 11047 | 15239,183 | 35463 | 41405
+05e223e6d4db29071823e1839ce36f1c,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,271 | 9964 | 11246,378 | 33791 | 35839
+062916576ae68d6eac6ace52ad57bf75,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,962 | 8634 | 10965,1753 | 28476 | 35323
+06d8ba5f1770031f32d3320e91e1fae4,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,2142 | 8654 | 10964,5050 | 28536 | 35322
+06f6f3fe70511c8eef937d0d43af0cd5,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9049 | 10418,29899 | 34396
+073f94b54dc83e17a83c92943b03660c,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7851 | 10345,26604 | 34293
+079c064a23585aebd2d95f234fafa0b0,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,566 | 9884 | 11048,914 | 33578 | 35466
+07ec12cd8e46cdaad5a423aea831bf21,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,172 | 10519 | 13543,227 | 34543 | 39056
+089193a33594855b205ea1d472baebc0,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,933 | 10168 | 16163,1657 | 34048 | 42657
+0a7b61a6284415564f2104976f0d160d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1869 | 10808,4165 | 35015
+0aed9d4bbeb578ef8a98036c227cd395,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,136 | 10064,177 | 33909
+0be134381b03b64f5527915eef4c47b5,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,256 | 10351,358 | 34301
+0cdeca9c14ade8beb5044534608b56a5,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,323 | 2274 | 10343 | 11455,466 | 5404 | 34291 | 36114
+0cfd7c854fe65ba7a71d8f257ccf53fc,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,533 | 10151,850 | 34028
+0db29125f1a826daa7e25741205af6f1,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,911 | 10299,1598 | 34227
+0f6373e16a3b23c52ce625cc836aacaa,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1403 | 10726,2855 | 34864
+1044f147de6665f4a7799ddb1bafe063,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,525 | 10758,838 | 34916
+1123eb5aeb3f488f839d12765acf0c75,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,716 | 11043,1212 | 35456
+11334987eb86a58e022364c54ff9d854,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1107 | 10109,2080 | 33973
+129ac7ff633972af43cc86cbea4c7e54,4,True,4,Benign | Scan_A | Scan_sU | Sparta,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1,2,0:1 | 1:3,True,True,2316 | 7983 | 10646 | 11256,5475 | 26836 | 34732 | 35851
+1363ab261ff8ddf59c242071db412afa,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8230 | 10328,27409 | 34268
+137618719d63eb050495bdab4859c57f,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,378 | 10828,556 | 35056
+1440bbf37afd01002ac353e367c76daf,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1321 | 9435,2658 | 31562
+144d618519ecc78be72095ba91271d90,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7896 | 12503,26680 | 37558
+163ac8b9e3ac3911f03b660662b066e6,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,91 | 10130 | 17017,118 | 33999 | 43807
+16b4496fd64e260ea779fde5873a5dd4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1029 | 11177,1882 | 35760
+16d6787452cd3ab2ccb79155ab63e7f9,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,229 | 10121,317 | 33988
+16e85a6602c614f8403dc9dc29af66b7,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,2128 | 9122 | 10010,4993 | 30190 | 33842
+173478e5f20471bfffd48a1444d67ec4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,886 | 10628,1548 | 34705
+17dedeeb9bcf7a15d590202e89f04e5a,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,850 | 14219,1475 | 39994
+18066b2402d50d07fd879eea436cb5ac,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9679 | 10413,32679 | 34390
+183deee0caee6a49053e9c1ec3919cce,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,943 | 10919,1682 | 35231
+19a1066ca373bf556ebbd2c6800558af,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1388 | 11176,2816 | 35758
+1ac35fc00b6303c1eeb8c4d9a29fa7b6,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,394 | 3375 | 7926 | 10296 | 11277,585 | 7895 | 26734 | 34224 | 35881
+1ac48379043bb935f5a0b8c5c1dd893a,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8082 | 16600,27041 | 43237
+1b3f81c4d2e276b0387d390e983fb907,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,430 | 10841,642 | 35087
+1bcfc6a1c63fbd09b25153258fa7628e,3,True,3,Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,470 | 7900 | 17867,719 | 26689 | 44971
+1c3d81f7c9f771f1814e97f295993106,3,True,3,Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,1431 | 9140 | 18322,2920 | 30290 | 45604
+1e3bf814a7015ac5d95c1305b7ab47fd,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8049 | 10165,26972 | 34044
+1f645091b22030a05528126307086e0f,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,264 | 10219 | 11702,368 | 34109 | 36456
+1fe3a483a0611deded68def65e71eeaa,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,977 | 10627,1787 | 34704
+202e29a0fac64b1d0414d1bc4e18e9b2,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8798 | 10888,28954 | 35173
+20aa142a838ec7618ccb008c6a655f96,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,414 | 9962 | 12158,619 | 33789 | 37085
+20b5e9adcb018a2898ca56ed6c87ac87,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,9250 | 18720,30716 | 46157
+21432e7aea36dcf36993b94f0fea3a49,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,366 | 9448,533 | 31626
+21924f3285d7d7398c9d3b8833f6e4de,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9709 | 11092,32808 | 35558
+22bbfcb8324344672d78b8e3e05813bc,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,344 | 10226,500 | 34119
+22cd1c0f267ed79680a1186106eb7f4d,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8024 | 14239,26924 | 40023
+23772be7162fe73289079225295227d8,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1850 | 10399,4120 | 34367
+238e3c3b544d98f07d77391e166b4c3f,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9441 | 10377,31578 | 34333
+23d2655e8b12640901dcb063725a438e,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7815 | 10240,26537 | 34138
+25ab877b143bc164addc4315f4809fcb,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,537 | 9974,855 | 33802
+262b2db9146e204b4b525c68b45a4750,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,71 | 8122 | 11164,87 | 27145 | 35731
+28d856025f081fc8b11da7ccc5a55d67,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,161 | 10899 | 16189,211 | 35188 | 42689
+28ef857896304dabeecc9d6263fcc4c1,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,817 | 11116,1424 | 35626
+29a202c2014f99afe574a0b03b5bbf54,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,177 | 8729 | 10305,237 | 28759 | 34233
+2ad6dac7d6e397d226d0be4fb45ef359,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,133 | 10101,169 | 33962
+2cddbe63ea015a488797b08cd086b482,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,375 | 10091,552 | 33944
+2d0fc6833d44996d24ba619670514fe2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,262 | 10253,365 | 34160
+2d605584edd9de627878f0025a7bfd49,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1937 | 10846,4363 | 35093
+2de2feaa15a1ddc50f56da939456f3bf,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,72 | 8768 | 10011,88 | 28873 | 33843
+2e4b79cccdbbfeb11bf370093469a9de,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,561 | 10088,903 | 33939
+2fb2e68f30828722469d31b7fc816f09,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,529 | 8745,843 | 28806
+311463fea334bfb886773149112aca77,4,True,4,Benign | Scan_A | Sparta | bruteforce,Benign:1 | Scan_A:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,1598 | 2342 | 7749 | 11271,3368 | 5523 | 26444 | 35872
+329787b273815e3777893ed3bebed364,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1434 | 10188,2928 | 34073
+334cab1d53f5fbbb3f6ca6ec0b503460,2,True,2,Scan_sU | Sparta,Scan_sU:1 | Sparta:1,1,1:2,True,False,10995 | 18845,35375 | 46324
+335fc5f57d6c919da0894b92ba380217,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,622 | 10517,1030 | 34541
+337571d6d1cb93bfa7dc2ceb4f4b84c4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1567 | 10891,3281 | 35177
+33fe794c73fb0ffc42d1b58c83a6de1b,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1560 | 9581,3255 | 32251
+349499aa3f10f9951b3b7ad11db6b66f,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,484 | 10738,749 | 34882
+36b52435cda2da1300f5c5f98a3d5600,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2229 | 10661,5332 | 34760
+374fffb4ad13315c3dcf2a683c78353b,4,True,4,Benign | Scan_A | Scan_sU | Sparta,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1,2,0:1 | 1:3,True,True,2395 | 7821 | 11144 | 14122,5615 | 26549 | 35682 | 39868
+3789bd7a332c503c8c79e8d8e36c335b,2,True,2,Scan_sU | Sparta,Scan_sU:1 | Sparta:1,1,1:2,True,False,10746 | 17174,34893 | 44007
+37dc2a70ea0c23092ff618b31b907c8e,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9389 | 10887,31384 | 35172
+39aefd929e9efa15576f1709770db192,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1269 | 10435,2492 | 34417
+39f9b965a4aa4ea0d21d623e4481d00f,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8891 | 11071,29305 | 35512
+3a8fefa1d819b152a26f27b32dafe9d9,3,True,3,Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,1588 | 9342 | 15541,3340 | 31166 | 41814
+3c4caaf46e2ec3433ce6683a71cbced8,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,505 | 2473 | 8512 | 9998 | 11357,795 | 5763 | 28113 | 33827 | 35980
+3c763ed85235109a4a9d25e035129eb1,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8108 | 13442,27107 | 38909
+3d21622f9b85b5595f812ebd86de513e,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1685 | 9375,3602 | 31326
+3d7e48a86d3db659448e61974c46483e,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8407 | 10632,27842 | 34713
+41048d2bffdba327390ab3da2d61027c,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,863 | 8566 | 10162,1500 | 28274 | 34041
+414edd89231f9926e7a60d344c7c78cc,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,865 | 11035,1511 | 35448
+416655c5bce6eb37bdd906bc5616ed5d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1569 | 10947,3287 | 35292
+4243e2e4b7ff26afdebb301588a71a54,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,183 | 9989,245 | 33817
+427e1d555dd6e040e8e412c54f7f69ef,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,649 | 5346 | 10028 | 12680,1073 | 14858 | 33863 | 37801
+42941bf0e86e968ef79f2585b8d44ad5,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,62 | 12259,77 | 37218
+42adcfd1ac048f1608f4ca898f76cfcd,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,40 | 10945,50 | 35287
+4374cb2ca1987dd01627d9cb922f0bdf,4,True,4,Benign | Scan_A | Scan_sU | Sparta,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1,2,0:1 | 1:3,True,True,2393 | 7942 | 10038 | 11449,5613 | 26763 | 33875 | 36105
+464a13784a3e610732248c558a78171c,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,664 | 10268,1097 | 34183
+46c8dcec1013db45193b2d1627eefe3f,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2015 | 10414,4625 | 34391
+470ab8d81cdfca8db7346d1ffdad2f42,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,92 | 10416,119 | 34393
+476081dfcc11d08a30170ace8232e2c1,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,70 | 10068 | 11707,86 | 33914 | 36461
+4844e1ab5a8a7eff328a3c6b9f05a004,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1090 | 11153,2031 | 35693
+48a9787fc6840ee2c9334aef0e1120c9,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,506 | 10430 | 17087,796 | 34411 | 43901
+4981da98e052962ef0569b5354b9562d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1064 | 10400,1961 | 34369
+49832b708645eeddf616ffff89e55d3a,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2178 | 10409,5153 | 34383
+49edaf84c599d47fdc58f6a063c49c84,3,True,3,Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,1121 | 9365 | 18793,2104 | 31282 | 46251
+4b89fd9771dbb0796641615b87af661e,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,143 | 9399 | 10635,190 | 31422 | 34717
+4c204ac99b3d78ae0d5e805fa46ee4b5,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,703 | 10265,1183 | 34178
+4cdc2452634e828d639b30455601b742,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7781 | 14881,26491 | 40893
+4d68465f72880508a3844cf3f85187a7,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,9080 | 17489,30010 | 44451
+4dcb6dd7f226551c1a0ef6e836b835fb,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9306 | 10195,31003 | 34081
+4e085bea0ca8cd7d5bb8974777c26052,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7997 | 10234,26861 | 34130
+4e28b4e75edf9cd616dd48bd29eae28d,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7904 | 10024,26693 | 33858
+4e97cf61a9317821ddc10af0198fb956,3,True,3,Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,2,0:1 | 1:2,True,True,2298 | 7855 | 11228,5445 | 26608 | 35820
+4eed5a0dca94d73693374ff9e6e7d9ad,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,128 | 10047 | 15282,164 | 33886 | 41464
+4f7ce3b064f7c512f0b6e1d14dad5999,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,179 | 10675 | 14287,241 | 34778 | 40088
+4ffe946fcfe9dfb14074ddef933fb3c6,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8151 | 13905,27212 | 39570
+50fa005cceb78545c7d4dfdf8898b32a,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1533 | 10000,3187 | 33830
+511aa5e355125a54208ca65dd47b9e03,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8035 | 10200,26942 | 34086
+51660eafd0cdebb56c818c6f461348ba,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8976 | 10003,29617 | 33833
+525628e971a4791d2d52f70190aeebb2,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7736 | 16707,26430 | 43380
+5258216c050cb516b607bb15e75d49cd,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,356 | 11165,519 | 35732
+52826e8a05acedca9e8599fd67bedc01,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,377 | 10550,555 | 34582
+5314c03afc3ace6d5b2c5f3751e86ae2,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8999 | 10163,29670 | 34042
+53191af59acf2d9b1958dc26bca83a00,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,711 | 2953 | 10170 | 12172,1201 | 6795 | 34051 | 37101
+537d3bf1aa12380bdf5f18077e1cb710,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,352 | 9948 | 12848,513 | 33775 | 38033
+544182a4b3267b280344ab5eaf191f87,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7859 | 10783,26617 | 34965
+5463b16200d8a4c3434536e38d607af9,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1216 | 11146,2349 | 35684
+5480c1c7af26678933abe489311f340e,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1046 | 10576,1922 | 34620
+54b880350396d7ca1bff498fbb33d201,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,45 | 10624 | 19954,57 | 34698 | 47832
+551e1acdfbeab38e5b34b835fee42f89,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9613 | 10022,32357 | 33856
+55a654989430386f627fff79d81c7614,4,True,4,Benign | Scan_A | Sparta | bruteforce,Benign:1 | Scan_A:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,1363 | 2475 | 7696 | 11458,2758 | 5768 | 26378 | 36118
+57acd96e793dd8acc98d57f2afd8506b,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,201 | 9985 | 12102,278 | 33813 | 37004
+57d3d5a0cf67e381025e0acdb7fb8576,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2173 | 10714,5140 | 34848
+587d4bbbddcf93aaab7d6f902e770121,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,417 | 9898 | 10059,623 | 33615 | 33902
+58a21f23e7ed84d41f61b78672640b5b,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1901 | 10286,4250 | 34208
+5996751266247c8bfe6fb212a30a2090,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,647 | 10529,1071 | 34559
+59982ab01fb6854599bddaace26866e2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1407 | 10489,2862 | 34495
+599c2c8b161c32e6df1cad2c8efc007d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1220 | 10911,2360 | 35218
+5a4f03d7721878b3166e9ab9e895bfe8,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,1602 | 2308 | 7711 | 10741 | 11198,3380 | 5461 | 26396 | 34885 | 35785
+5b818f24333f6978c47bb374865ace37,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,826 | 10984,1443 | 35357
+5bacb1b688e9d17cd9ddedca1af70a9b,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,2231 | 8367,5334 | 27739
+5c553b8abb09813bccb6f59a287796e0,3,True,3,Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,2,0:1 | 1:2,True,True,2288 | 7697 | 11429,5427 | 26379 | 36074
+5c5d056ccfb93cb8a14c1906cbc75977,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,788 | 11174,1368 | 35754
+5c85936d982c3d08cb076ee6a44f4cc2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,857 | 10060,1487 | 33904
+5ca74731eae42cbb4139b7aaca42b760,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,21 | 10019 | 14902,27 | 33853 | 40925
+5de19f9e6982920a3b91f0e1696fe341,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8469 | 11235,28015 | 35828
+5e39f9c61427c452066c9f9516d806d9,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,892 | 9928 | 10818,1558 | 33752 | 35031
+5eddd64219cd55578fcda320709b944c,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,64 | 2377 | 7706 | 10014 | 11777,80 | 5586 | 26390 | 33848 | 36562
+6093b018c76e0cf71851a55acac1f7ac,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1133 | 10553,2133 | 34586
+61d1a6e875dee70e2e6bee17d7a1df09,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9212 | 10652,30554 | 34742
+620fe2311015e923e263d1f46365c1f8,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8281 | 11145,27556 | 35683
+62f939a5518ab90a63f6abd081fc3619,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,255 | 10527,357 | 34557
+63b6028df3de907e190e5a9c3de1fa65,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,662 | 8145,1095 | 27198
+63d106ef5ee287b41654bd23cf6dc123,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7800 | 12131,26520 | 37050
+641ec8ffbd6aafabe8fad5f1845a5570,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1908 | 8114,4274 | 27128
+64b7e7986d9f065bfd46424f980cdec0,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1471 | 11063,3010 | 35502
+655ccce990556bc0b4eeae754a69a26f,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8515 | 10499,28122 | 34510
+65714c3424afecd04f4f963597856412,4,True,4,Scan_A | Scan_sU | Sparta | bruteforce,Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:4,True,False,1 | 7703 | 9957 | 16885,1 | 26385 | 33784 | 43622
+660335b98a2290bbf059ef0eca48e9e8,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,709 | 9986,1196 | 33814
+6694612c0c2efd4fd8c0599d83a0acb4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,409 | 10681,610 | 34789
+671d2764617a23b7fca384009e34616c,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,1374 | 8844 | 10894,2782 | 29134 | 35182
+67c54635c121ba9ede1f011856dd84bd,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1597 | 10642,3367 | 34726
+68743cd96676618626ee38cb4e1e25dd,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,468 | 7962 | 10475,712 | 26800 | 34476
+68b965d3235179e17c630e2bd61e3316,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,288 | 10281 | 13224,404 | 34202 | 38581
+690a339996a35a9ead0f8df272d6e0c5,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1506 | 10323,3114 | 34260
+69ba2f30d47488b74dbb153da7c2c06c,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7823 | 16423,26555 | 42985
+69ea1f63b9e32efc396f7312c5d98a66,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,571 | 10404,924 | 34375
+6ada9effb1ab321d961e79bc564bbeb2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,384 | 10890,565 | 35175
+6c52ede85cfa6f8526207886ec8b9b6a,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,587 | 9979 | 11290,957 | 33807 | 35899
+6c71cb70a1d17ccffba35a91d8f9f334,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7845 | 10158,26589 | 34036
+6c871e70175940ffab1b553c4af0a604,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,1131 | 8050 | 10963,2125 | 26975 | 35321
+6cd10069f1afb70d8db2dffdca7088c2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1015 | 10633,1850 | 34714
+6dbd6f4f64cde070aa1b8c883d416cbf,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,1846 | 2417 | 7718 | 10986 | 11558,4112 | 5666 | 26406 | 35359 | 36250
+6dc2f580d6ce32aac6eae5780d06de21,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,9702 | 17624,32782 | 44628
+6f8f5edb7173c9134746fb19afb26088,3,True,3,Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,2,0:1 | 1:2,True,True,2778 | 7868 | 12788,6393 | 26631 | 37958
+709894c0b8828bba04bfc49b9bddd191,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1424 | 8718,2903 | 28719
+709e9d0dcb6906f4c21bbd2f6d783363,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,1756 | 9002 | 10845,3843 | 29694 | 35092
+727bc23ecd06db390ad6780ee6c303c6,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,903 | 10693,1586 | 34806
+72dbd1bd7deec5e6ad0c72142779dd7d,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,836 | 2347 | 7709 | 10631 | 11247,1456 | 5531 | 26394 | 34711 | 35840
+730c7238d31a96d16e648345b70bb7a6,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1395 | 10128,2842 | 33995
+76ba669dd8d7b750236b56d966754e5f,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,109 | 10927,143 | 35246
+7792886a2f67cfbd342d987269286492,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,20 | 8416,25 | 27878
+77d297594ab31cef738b6278b17b0d94,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,279 | 10609,390 | 34673
+781629febce82b0e457c635c2483e6cd,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,757 | 9965,1302 | 33792
+7b44dad1a8164786fe85ab8dcd8cafdd,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1104 | 10922,2066 | 35235
+7b64350d2ccd82a395aaf1a786455678,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,59 | 10696,74 | 34813
+7b6ab0dda4c749ad7b9d514058125922,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1648 | 9113,3496 | 30150
+7c21940d0199b28fcb3565ab4312fcf4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,809 | 10393,1408 | 34355
+7c63fa183838af28a362c591eee3eb87,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1605 | 9978,3384 | 33806
+7c75cfba7bf5831e6e90786a419b1445,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8212 | 15558,27356 | 41841
+7daf08d6281d5a736634fe51740381a8,3,True,3,Scan_A | Scan_sU | Sparta,Scan_A:1 | Scan_sU:1 | Sparta:1,1,1:3,True,False,8159 | 10816 | 14851,27229 | 35027 | 40849
+7e5238e1694d00978f0519caf37f278c,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,2091 | 7921 | 10365,4877 | 26723 | 34316
+7f74a891e324b741dd05f390455f5e36,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,187 | 10235 | 14046,250 | 34131 | 39761
+7febea5f4af7c90c7b5e801aae39778b,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7945 | 11552,26766 | 36242
+8072e6173c993974bfa52db9b04856e3,4,True,4,Scan_A | Scan_sU | Sparta | bruteforce,Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:4,True,False,257 | 9424 | 10204 | 12134,359 | 31523 | 34090 | 37054
+83c2678c875abf3a1bee34b9fe26c611,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,478 | 10016,738 | 33850
+8520823ac7b452a6c6b0af258297483d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,134 | 10918,171 | 35230
+85316d0b1918970e7f337d4af6113655,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1658 | 10049,3522 | 33889
+85988564a7db576b74968fcad9925230,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8590 | 10307,28351 | 34236
+859da4f7d0f40418729b5b7e405b0b17,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,495 | 10036,780 | 33873
+867fc25a3cf1c9cf6c39bdf1a848d234,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1714 | 10429,3716 | 34409
+872f8f359f6adfa1c3c9d1998eedafd6,4,True,4,Scan_A | Scan_sU | Sparta | bruteforce,Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:4,True,False,628 | 8526 | 10791 | 18961,1038 | 28154 | 34976 | 46486
+872fe86b079d29aec64e223c645127b5,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9696 | 10900,32761 | 35190
+87937d2f0ea207f8662e12fe27c4bfb7,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,95 | 10288 | 13179,122 | 34211 | 38517
+87eb96699a25199da9e53d9854cfea17,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,546 | 9995 | 14456,873 | 33824 | 40316
+89a090a298cd26e0cc2b4076afa80f4f,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,12 | 2303 | 10111 | 11253,16 | 5452 | 33975 | 35848
+89d09dece8f25466cfc2e8c8b9c0cf8c,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,184 | 10083,247 | 33934
+8a2ab247254b9f5d2e42bda701f9cdf2,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,38 | 9942 | 16255,46 | 33769 | 42770
+8a395bf0272b164292034d33d9658169,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,98 | 10353,128 | 34303
+8a7fc7b3dfc490cad7d578f2a3f98901,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,681 | 11003,1125 | 35393
+8c35556679abcba8dca1c4d12a28b707,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,1087 | 8828 | 11061,2021 | 29082 | 35500
+8d454ad6415480b52ac9998b045fa3ba,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,160 | 4374 | 7698 | 10401 | 11586,210 | 10999 | 26380 | 34371 | 36287
+8dc103f3f2464686237866f9d9f1ecdd,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1632 | 10618,3445 | 34688
+8e7cad66292969125ad8f6e1c68ab599,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1364 | 11024,2760 | 35430
+8e934b912e3768f479bec61c2e85e163,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,7 | 10384,9 | 34342
+90c139fe7c1af4468307705b830aec9d,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8326 | 11171,27645 | 35749
+90c841bd33307e9f1ecee749ecacab64,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,539 | 11169 | 11516,859 | 35745 | 36193
+91cac0463d097d4d3d077a9ff32c4b02,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,173 | 10114 | 11222,229 | 33978 | 35812
+925e58e191247a4e342833643dd30695,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,270 | 10544,376 | 34576
+93a2a098eee77d390531b3def2edc6de,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,54 | 10090,68 | 33943
+93ad725425c27fb740b62fc5246b856c,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,166 | 19847,218 | 47689
+93c2119c0f82ecab028bcf0ac317b098,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8922 | 9984,29431 | 33812
+942f70dcc8472dcce451d53459f3c74b,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,998 | 7960,1820 | 26798
+943b218a0c887c4f9182693b078e79b4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,243 | 10319,339 | 34256
+94dd35f075db7b961b6b16f850ee8b4d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1237 | 10333,2393 | 34273
+94ef0f2e4b1551b5af0e9e2e1d7042f2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,427 | 10355,639 | 34305
+9503aa4ec66ba2d42172158c51815b83,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8004 | 11023,26877 | 35428
+96e2101442811127e927d857a5b2247c,3,True,3,Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,2141 | 8618 | 14437,5047 | 28433 | 40289
+96f7a5f5fec3ddd5c5b95edab007431a,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8070 | 13026,27016 | 38285
+9739a7fedcbe19feccedb8d8f81e4d64,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,227 | 10113,315 | 33977
+97eefc07bc0e848f243fc7ed29c95af4,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,412 | 10054 | 12097,616 | 33897 | 36994
+9801d3aa801c61c83909cfc97edac367,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,951 | 7925 | 11156,1706 | 26732 | 35705
+984302e927a9f0b739ba6eca1af2586c,3,True,3,Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,760 | 8285 | 16284,1307 | 27561 | 42806
+98475136a6e3d4145913886c48e824c3,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,153 | 10851,200 | 35103
+99f60a369dac647cdad87bcf4cda4f9b,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,864 | 14900,1509 | 40923
+9a27b9f7a44294c2043cf74350bf5165,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9260 | 10821,30788 | 35038
+9a513f30f60b82ee552f8f3ce5f503f5,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,66 | 10239,82 | 34137
+9aa6d7f4fffe29badc383e66049b14e9,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,733 | 11127,1250 | 35654
+9b675f27336d8c86605bf585cbffc6dd,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,339 | 10205,492 | 34091
+9b75968c484a70a6fc9debca7701c23d,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1050 | 8656,1931 | 28540
+9bbc05a54cf83c12c81bf513fe0bce99,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,1613 | 9370 | 11111,3402 | 31301 | 35616
+9e485cf2b9948ccebbb86a556ee76015,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,847 | 10697,1471 | 34815
+9efab70b569653e8d17f686ca5e4bf47,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,397 | 10649,588 | 34739
+a27596e03f15667cb3e70f78c82ded9b,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2101 | 9996,4901 | 33825
+a28e49285882e19ca87f9e61b788017b,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7838 | 14959,26582 | 41008
+a2cca282c2a56031ea6c05a10285e75e,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2192 | 10902,5209 | 35194
+a3f92627814998f703780af1cd17cbac,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8857 | 10759,29169 | 34917
+a596d5c076256742802a60ac56e08869,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,168 | 13422,222 | 38874
+a643c14f72f44a38794177c3136dc9f7,3,True,3,Benign | Scan_sU | Sparta,Benign:1 | Scan_sU:1 | Sparta:1,2,0:1 | 1:2,True,True,2239 | 9943 | 11528,5348 | 33770 | 36211
+a6daae8eeddcffcd9ea5b364891f7082,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8294 | 10462,27576 | 34454
+a756067eef82e2f857a0e3817b3cb0b7,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1841 | 8061,4101 | 26994
+a83a17ca8f511dbf28151711a9be9dcc,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,365 | 10445,532 | 34429
+a8f286f4ef79d91f2c174044c42d3ce4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1667 | 11065,3550 | 35506
+a8f5947f7ddf2cb9e87417f59418f95e,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,1273 | 9073 | 11098,2503 | 29979 | 35586
+a9b331abbbeb585dbc4eeb736dbac4f2,3,True,3,Scan_A | Scan_sU | Sparta,Scan_A:1 | Scan_sU:1 | Sparta:1,1,1:3,True,False,7824 | 10892 | 17566,26557 | 35179 | 44549
+aa674975146d5741a19ac885bb527e36,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9569 | 10999,32186 | 35382
+ab1d04cad68f7b0045f3bada614b5e37,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1912 | 10421,4294 | 34399
+ab785c0626d3b87bf6e620edc8d63b28,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,656 | 10390,1086 | 34352
+ac96310ea41eb677caaa4923374a0a2c,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,371 | 9454 | 10575,546 | 31646 | 34619
+ac9deceaad2ac56326e06b6f3fd30c38,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,297 | 9947,417 | 33774
+ad5c353b8baa0db81fd769f48b6c6612,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,154 | 9970,201 | 33797
+ad7c576b8f421d962524665282ce114d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,119 | 10391,155 | 34353
+adb0ae60bce8bd5a86cdcbae98e6b071,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,2130 | 9348,5004 | 31206
+adba4b38b7134bdab65b6097ac18295d,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8560 | 10099,28265 | 33960
+ae29e1aac01092a0b6526b54340acc0f,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,9 | 10485 | 13513,11 | 34490 | 39014
+ae5d414d996873f5ba4a611af4031eae,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9094 | 10763,30060 | 34924
+af23d570716d2fb994f0f8c496d5ee5e,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1610 | 9106,3395 | 30108
+af9b44b56b1c27cf68005c74d6bbe434,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,682 | 10860,1130 | 35118
+afb957d8ee9d0afb9c76a6c356f017a0,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7919 | 10398,26721 | 34363
+aff3ed8b5d98def2a7f3f45ee553b039,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,196 | 10607,269 | 34669
+affbd164bc4be17f51763532f89abb84,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,878 | 10956,1536 | 35311
+b151fe5e83aa9119df2136f753b026fe,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,90 | 10039 | 11341,116 | 33876 | 35961
+b1d8e500b67be072bfc34e1135a0f6b9,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,1249 | 2279 | 8001 | 10044 | 12692,2422 | 5412 | 26869 | 33883 | 37816
+b20bab9b5428e62eb2fac731fb8bdb35,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,149 | 10139,196 | 34009
+b278b2ee55e7188a63fef9ad7e847ac1,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,9704 | 12050,32785 | 36921
+b280781275c9a2a330b2152e01e3f678,4,True,4,Benign | Scan_A | Scan_sU | Sparta,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1,2,0:1 | 1:3,True,True,3027 | 7914 | 10082 | 11918,6942 | 26711 | 33933 | 36735
+b32f59a6a4fa11b296becdd6f2068cf9,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1485 | 10246,3048 | 34146
+b3933a3679ad4c196419e601b045cdfa,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9256 | 11013,30735 | 35409
+b47da3b75e8f0453532e104c3e55a4c8,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,285 | 7927 | 10332,397 | 26735 | 34272
+b622ed9ed108cef9d29cbba943bbcd9a,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9344 | 10315,31174 | 34251
+b74607bd4f6614d477c7ecb50f466cbe,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,333 | 10374,484 | 34329
+b779e1b75c89738b55d148ef2f517190,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1875 | 9706,4181 | 32792
+b96d9dffa742a9b1e92c4a60631f447b,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,462 | 10438,706 | 34420
+ba640bd9987862aa9bbd5b5af7a9ae21,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,1775 | 9766 | 11016,3907 | 33034 | 35417
+bab863e64429c92220bb7f578e942509,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,490 | 11864,765 | 36665
+bad66dea014e3a1081a1bcfb3af9cb1f,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1670 | 8320,3564 | 27635
+baefeac7340f46bf6cf59fb21a7b51c4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,589 | 10269,960 | 34184
+bafbc8f1cfa77bae0bf3838f935825b4,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,359 | 10095,523 | 33955
+bbce777a7e54cd8021a4fb075098d12f,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,27 | 10617,33 | 34687
+bd62fde9326ddb29049881684c1b596e,4,True,4,Benign | Scan_A | Scan_sU | Sparta,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1,2,0:1 | 1:3,True,True,2325 | 7730 | 11087 | 11405,5493 | 26418 | 35543 | 36038
+be00474ce63493ec7d7ff2328306beab,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,554 | 8059 | 10975,896 | 26992 | 35345
+be2aa2d2f15689bdd23dc51caa2cba92,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,129 | 10221 | 12724,165 | 34113 | 37866
+bec055521bd91ec2c2ddc88cb74432e9,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,400 | 11096 | 11548,591 | 35567 | 36238
+bf7d122e5fcc856abc05c40b66ef50e1,3,True,3,Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,1,1:3,True,False,773 | 8433 | 11007,1338 | 27914 | 35400
+c15a639ba0ef4fad2c6719a6c0fb7b22,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,834 | 10688,1454 | 34799
+c20073fbdf7b519cbbffa42489ca26c6,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,635 | 10526,1051 | 34556
+c25e92dc0c8530242960583096a810b3,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,4 | 9954 | 11566,6 | 33781 | 36263
+c294c5a1d07fced0c13b7e808d575edf,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,893 | 11031,1559 | 35442
+c2e42150d74c5a6e56a34542c017f275,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,8 | 9953 | 13631,10 | 33780 | 39181
+c35a6c09fe73ba50902da00dfd87a7ca,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,169 | 9796,223 | 33170
+c3c0a800bb7c431d50d3ba971735f1b2,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,35 | 2862 | 10272 | 11194,43 | 6573 | 34189 | 35781
+c44c9beb26d4a6e42cfb9185259d2973,3,True,3,Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,171 | 8207 | 19701,226 | 27349 | 47490
+c729ffb742ec450fa76fd23192587674,3,True,3,Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,2,0:1 | 1:2,True,True,2318 | 7789 | 11439,5478 | 26502 | 36088
+c7912802bd821453c47398a9ec8094c8,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,698 | 10236 | 11479,1177 | 34133 | 36145
+c834847beacdf3efb03897ef1761d294,3,True,3,Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,2,0:1 | 1:2,True,True,2380 | 7739 | 11604,5590 | 26434 | 36314
+c887b754789adc4f0563ee489daa39b5,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,46 | 10875,58 | 35148
+c9260223da485082870d0b3163a4ffa9,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1727 | 10257,3755 | 34165
+ca9d95d10f583029874e8282936a346e,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8348 | 10440,27697 | 34422
+cb950a14f9a7eb462b361b5b49431eac,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1289 | 9471,2559 | 31683
+cc6dbfd3a34053625bbc60c01f761449,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7763 | 10871,26461 | 35138
+cd46ea80630113ea62504587bd29b5b9,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1504 | 10654,3111 | 34747
+cdae7245edd7afcc27e5a997bab4e54b,3,True,3,Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,2,0:1 | 1:2,True,True,2246 | 7954 | 11239,5356 | 26785 | 35832
+cdbf3cdcec41350d55d73a0f2a66cac2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1972 | 10153,4483 | 34030
+cded22e0b958c1149dfe9ee7b7360bc3,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,345 | 10717,501 | 34851
+ce09433621d674d3cff91917ccf09448,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,176 | 10479 | 11358,236 | 34482 | 35982
+ce97d1328d5fd1315f6c98aea4813446,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,87 | 10466,109 | 34463
+cf77e1c25bcfd6c620fe5494e0556725,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,782 | 10798,1359 | 34990
+d02270c638ff6cbe8383c96eadc5d2a5,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1165 | 8899,2207 | 29339
+d04456ad74bb2dc70e42e81d9d0587dc,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1926 | 10739,4335 | 34883
+d0bb830f9ff851435cefa29ae83590d8,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,14 | 11206,18 | 35793
+d0d31d4b2ce5c96e66d0165e855abded,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,7822 | 16138,26552 | 42621
+d32eb4dc8de9ba57eaccb65f01c4674c,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,2064 | 9883,4788 | 33576
+d33439f690a4e56f5829990fac06b514,4,True,4,Benign | Scan_A | Scan_sU | Sparta,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1,2,0:1 | 1:3,True,True,2234 | 8097 | 11046 | 11261,5343 | 27078 | 35462 | 35857
+d368313c9f1eef1c67cc3973c4754f46,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1126 | 10987,2116 | 35361
+d4123cb44af7c10863557332f4c1c0c2,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,753 | 11088,1292 | 35545
+d4793cc78a5aa9995cecf746baa30c7e,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7752 | 10468,26449 | 34467
+d5637f46fb8e966784788969a84319bc,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,402 | 10854,595 | 35106
+d7298f23149150255ce4f06419f930ca,3,True,3,Scan_A | Scan_sU | Sparta,Scan_A:1 | Scan_sU:1 | Sparta:1,1,1:3,True,False,8983 | 10765 | 17222,29631 | 34927 | 44073
+d72c9818c3d271804440d87b8f02ed2f,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,454 | 6934 | 10639 | 11281,688 | 22398 | 34722 | 35886
+d82832a070fd4b513dbb82a6e4ccd326,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1844 | 8465,4106 | 28006
+d910483f4007c7324e579072f52f0b79,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,407 | 10876,606 | 35149
+d92cf3a53dbaf67481a2ad6e3e57931e,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,661 | 10067,1092 | 33913
+d94c8be81fa596a5b3f00a7f132ee44a,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,233 | 10444,323 | 34428
+d979ee52183cd93431983a029ba9c7a3,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,970 | 10778,1768 | 34953
+d9f81facdfce3f53c0359111a5a161c0,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,588 | 10647,959 | 34733
+da7698380dad185c21d5e34307759a3b,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2124 | 10838,4981 | 35078
+da9490b91a8cdc20a5b31ce13c20088f,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,245 | 10692 | 11385,341 | 34805 | 36016
+dab7b8b23540584c96377df95f28c396,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,16 | 10029,21 | 33864
+dbc61af19376dfc70f817dcd9d11cddc,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,214 | 3597 | 8580 | 10002 | 11269,297 | 8546 | 28327 | 33832 | 35867
+dbf956ad962cff35a4de1aa5042112cf,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,446 | 10822,668 | 35039
+dc09bbfd00268b4d73be7b837c808d02,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8261 | 10331,27512 | 34271
+dc4096221d6b5727c7cf5b7b7341ce7c,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,147 | 2714 | 8676 | 10473 | 11217,194 | 6242 | 28614 | 34472 | 35807
+dc884546cb661ed58a5a4b7d6341ee1a,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,258 | 10606 | 16703,360 | 34668 | 43376
+dd932ac823a32697ce3e4e3feb6fe18c,2,True,2,Scan_sU | Sparta,Scan_sU:1 | Sparta:1,1,1:2,True,False,11008 | 17902,35402 | 45018
+ddde041706a9312a6a0dc922d042d450,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,737 | 10183,1259 | 34068
+de6a339e505fa2ac56303510cd1afe6b,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,69 | 10142 | 16553,85 | 34012 | 43165
+debccd2973b7202ffb85de5765fd52d4,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,1285 | 3701 | 7713 | 10092 | 11370,2540 | 8875 | 26398 | 33945 | 35996
+ded70d26dd32e7d197e7f6c69f16eea6,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,705 | 10920,1185 | 35232
+df2fe7b7df20cb71e60a9345e28f1986,4,True,4,Scan_A | Scan_sU | Sparta | bruteforce,Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:4,True,False,685 | 8201 | 10637 | 17351,1136 | 27334 | 34719 | 44255
+df9cd7a3cc2d2f63f38d8881ec71a238,2,True,2,Scan_sU | Sparta,Scan_sU:1 | Sparta:1,1,1:2,True,False,11121 | 17725,35644 | 44772
+dfaab3739968b9661a3d78f363f8edfd,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1315 | 8583,2632 | 28335
+dfcd98be273a790d5acf6a376734f9a7,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,340 | 10291,494 | 34216
+e038f5121f36a701472e1a8f805d6df6,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,148 | 9945 | 14678,195 | 33772 | 40610
+e140fa97d5d145e4f36c2c9555de1a73,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8046 | 11069,26965 | 35510
+e1890b912a646b150ecbf5b5b1d8a15a,3,True,3,Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,2,0:1 | 1:2,True,True,2327 | 7733 | 11264,5498 | 26421 | 35860
+e227654218899f192d4f74fd6f0538fe,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,2203 | 3428 | 7737 | 10366 | 11331,5248 | 8080 | 26431 | 34317 | 35949
+e2eb407d31659f40356195b023d8fef7,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1044 | 10797,1919 | 34988
+e36a48454f2c8e616a5e6ac6bd948c96,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1842 | 7858,4102 | 26616
+e48faaa518c816e3cdf22b3a3bfad8b8,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,77 | 3183 | 9404 | 10551 | 11333,95 | 7341 | 31449 | 34583 | 35951
+e4a853d1f5984075498025630124a27a,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,9205 | 17927,30534 | 45052
+e4bc8bb98ced75efede3694783e1ea95,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,79 | 9987,99 | 33815
+e52fb7ddbc02edd38d96fc3e1f7cf748,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,213 | 10248,296 | 34150
+e561572d7fe916fa9eaced15159140d1,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,42 | 10539 | 13514,53 | 34571 | 39015
+e5fb05c3debad1b92fd9893d28f9445e,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,789 | 10933,1369 | 35256
+e5fef0b7e1921f7c71cc69311fe7849b,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,1242 | 12432,2412 | 37467
+e6a70efe01958b662c189a137de23bfd,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,37 | 10172 | 11869,45 | 34055 | 36673
+e732d3fc3b519058609d8de2964f1057,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9183 | 10558,30462 | 34595
+e766f7aef5d7c344ac8526549c9d7a93,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,141 | 9939 | 12366,185 | 33766 | 37364
+e78ad613906c4078164320b8f7816337,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,485 | 11136,752 | 35672
+e926f7e835183b31ab07f8f138372246,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1281 | 10317,2523 | 34254
+ea3ca201c1365d3b9d96641aad520ae0,2,True,2,Sparta | bruteforce,Sparta:1 | bruteforce:1,1,1:2,True,False,85 | 12079,107 | 36962
+ea76cb5337ff366bfef26ffc39acfc38,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1838 | 10752,4090 | 34906
+eae504d02b4649e614fa24ace53bd97d,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,851 | 10112,1477 | 33976
+ed61ccf6c29007e67d45d9078775937d,5,True,5,Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:4,True,True,1213 | 2823 | 8003 | 10966 | 11227,2342 | 6487 | 26871 | 35325 | 35819
+ed6ef5297340fdee425b2dfd201f84f5,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1748 | 10943,3810 | 35285
+ef22b93f5318bb9c8fb380de5e9dff7b,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1884 | 8870,4198 | 29223
+ef788e6aec74f4e524a2b1e83f4be242,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,870 | 10198,1520 | 34084
+f02f0d3c7077e0ee755f7348f2722df5,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,579 | 9071,947 | 29973
+f1ee493e987754cbbaed361ef5d47821,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,838 | 10590,1458 | 34642
+f2072b75959bd0cfbcebf0186818af34,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,3 | 10779,3 | 34957
+f23ca70654164ad4a1afee23b2733383,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,61 | 10009 | 11797,76 | 33840 | 36589
+f551f1459885a4aa45cc277c3bcf3421,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1031 | 8334,1888 | 27662
+f5caf56a33fede77655ed9427caa1d1d,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,88 | 9362,111 | 31274
+f681ccc89e149cfcb06e2cd003bc811b,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,277 | 6419 | 10546 | 11600,387 | 19828 | 34578 | 36305
+f7244e9c4d2c96e85ee0eb48e4312447,2,True,2,Scan_A | Sparta,Scan_A:1 | Sparta:1,1,1:2,True,False,8360 | 12909,27716 | 38126
+f77a42b75d1d6fecd35678dcee8732ab,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,731 | 10420,1242 | 34398
+f7e3c8bf9560a07a1b99a077628a7151,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8430 | 10279,27909 | 34199
+f804fc1dab3e1e31d170b924032fe15e,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1423 | 11066,2902 | 35507
+f8377829f3fb2acc299e561c9efc764b,4,True,4,Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,2,0:1 | 1:3,True,True,993 | 5888 | 10181 | 11839,1810 | 17202 | 34066 | 36637
+f87a8a595646403f7c91966b955dba4c,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,426 | 11014,638 | 35410
+f9e1e3e557732c4151cfc3046ef06bce,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,1083 | 10748,2009 | 34896
+fa81f4cd9851841bce339871b8c6b580,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,1915 | 9218,4310 | 30582
+fbc1831a214b545e236903b3e5c3ca85,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,7801 | 10146,26521 | 34022
+fbc2a85df463fbd3a7418a6698b7bc40,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,827 | 10223,1444 | 34116
+fc406968c4c0a654ad856b18e18e80db,2,True,2,Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,1,1:2,True,False,2088 | 10509,4865 | 34529
+fc7599e69017dece30be098584dd9e15,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8458 | 10934,27988 | 35259
+fcc7b120ad3c157f401c6763434e4784,3,True,3,Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,1,1:3,True,False,382 | 10794 | 13223,562 | 34980 | 38579
+fd5755903c1cb9cdefb849f13d53ae82,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9028 | 10119,29804 | 33986
+fdd4f0e20aa0e571e0cfd9d1f48bf032,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9829 | 10052,33323 | 33894
+fdfed349e04b3a8596d6da80c512906a,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,9203 | 10670,30524 | 34773
+fef9b84e2c97f85ac0e3bbfde9b51171,2,True,2,Scan_A | bruteforce,Scan_A:1 | bruteforce:1,1,1:2,True,False,777 | 9033,1347 | 29822
+fff2a82e73dfe0b474a0551e1a34c823,2,True,2,Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,1,1:2,True,False,8381 | 10439,27769 | 34421

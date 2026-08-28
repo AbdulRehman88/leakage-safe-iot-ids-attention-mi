@@ -1,0 +1,8 @@
+model_name,color_hex,mapping_status
+MLP,#005F56,preserved_original
+SHAT,#37C6A3,preserved_original
+SHAT+MI,#A8E6CF,preserved_original
+SHAT+CA,#FFD166,preserved_original
+SHAT+CA+MI,#5E548E,preserved_original
+RandomForest,#118AB2,extended_from_original_line_palette
+XGBoost,#EF476F,extended_from_original_line_palette

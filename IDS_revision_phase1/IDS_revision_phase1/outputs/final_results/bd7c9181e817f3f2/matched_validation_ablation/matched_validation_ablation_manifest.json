@@ -1,0 +1,60 @@
+{
+  "generated_utc": "2026-07-31T06:03:09.364394+00:00",
+  "analysis_scope": "development_validation_matched_ablation",
+  "source_primary_lock_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\locked_final_configurations.json",
+  "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "split_policy": "group_contained_identical_features",
+  "development_seed": 42,
+  "hidden_dimensions": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "source_candidate_count": 400,
+  "matched_candidate_comparison_count": 520,
+  "summary_by_k_group_count": 130,
+  "overall_contrast_group_count": 40,
+  "best_k_within_hidden_count": 64,
+  "selected_pipeline_audit_count": 40,
+  "selected_pipeline_fully_matched_count": 13,
+  "selected_pipeline_unmatched_count": 27,
+  "component_comparisons": [
+    "SHAT_vs_MLP",
+    "SHAT_CA_vs_SHAT",
+    "SHAT_MI_vs_SHAT",
+    "SHAT_CA_MI_vs_SHAT_CA",
+    "SHAT_CA_MI_vs_SHAT_MI"
+  ],
+  "matching_constraints": {
+    "all_comparisons": "same hidden dimension",
+    "channel_attention_under_mi": "same hidden dimension and same effective k"
+  },
+  "selection_of_best_k_within_hidden": {
+    "scope": "descriptive validation diagnostic only",
+    "primary": "validation_macro_f1_desc",
+    "tie_breakers": [
+      "validation_balanced_accuracy_desc",
+      "validation_loss_asc",
+      "effective_k_asc",
+      "trainable_parameters_asc",
+      "candidate_id_asc"
+    ]
+  },
+  "interpretive_constraint": "These comparisons use the development validation split and multiple searched hyperparameter candidates. They are descriptive ablation diagnostics, not independent confirmatory test estimates or causal statistical tests.",
+  "new_training_performed": false,
+  "new_model_selection_for_final_test": false,
+  "test_metrics_accessed": false,
+  "test_predictions_accessed": false,
+  "new_test_inference_performed": false,
+  "matched_candidate_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\matched_validation_ablation\\matched_validation_ablation_by_candidate.csv",
+  "summary_by_k_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\matched_validation_ablation\\matched_validation_ablation_summary_by_k.csv",
+  "summary_overall_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\matched_validation_ablation\\matched_validation_ablation_summary_overall.csv",
+  "best_k_within_hidden_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\matched_validation_ablation\\best_validation_k_within_hidden_dimension.csv",
+  "selected_pipeline_matching_audit_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\matched_validation_ablation\\selected_pipeline_matching_audit.csv",
+  "source_inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\matched_validation_ablation\\validation_candidate_summary_inventory.csv",
+  "candidate_manifest_inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\matched_validation_ablation\\validation_candidate_manifest_inventory.csv",
+  "matched_candidate_sha256": "ad801887b1edb40c7277b68b18e36c26a49261450968f386d8c75e785c8d8f99",
+  "summary_by_k_sha256": "6537ef6ae9ec024b6eed402183015839c2ceebe026fcf598f758c986f7aa0784",
+  "all_checks_passed": true
+}

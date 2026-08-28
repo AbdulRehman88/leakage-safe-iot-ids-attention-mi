@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-07-30T08:01:26.943560+00:00",
+  "lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "source_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_evaluation\\bd7c9181e817f3f2\\final_run_summary.csv",
+  "source_summary_sha256": "4b499c8ee799758d4ef1e927f217df422af60fdd0c452bcc15ead527ac7b8e47",
+  "integrity_audit_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\audits\\final_evaluation_integrity_summary.json",
+  "input_run_count": 280,
+  "aggregate_group_count": 56,
+  "expected_group_count": 56,
+  "seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "metrics": [
+    "test_accuracy",
+    "test_balanced_accuracy",
+    "test_macro_f1",
+    "test_weighted_f1",
+    "test_macro_precision",
+    "test_macro_recall"
+  ],
+  "confidence_interval": "two-sided 95% Student-t interval across five seeds",
+  "primary_ranking_metric": "test_macro_f1_mean",
+  "secondary_ranking_metric": "test_balanced_accuracy_mean",
+  "aggregate_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\five_seed_aggregate.csv",
+  "leaderboard_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\model_leaderboard.csv",
+  "best_models_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\best_models_by_task.csv",
+  "all_checks_passed": true
+}

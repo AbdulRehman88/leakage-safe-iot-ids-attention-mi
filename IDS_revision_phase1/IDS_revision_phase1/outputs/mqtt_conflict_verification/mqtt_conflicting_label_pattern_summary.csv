@@ -1,0 +1,18 @@
+multiclass_labels,multiclass_label_counts,binary_conflict,group_count,total_rows
+Scan_sU | bruteforce,Scan_sU:1 | bruteforce:1,False,162,324
+Scan_A | Scan_sU,Scan_A:1 | Scan_sU:1,False,51,102
+Scan_sU | Sparta | bruteforce,Scan_sU:1 | Sparta:1 | bruteforce:1,False,42,126
+Scan_A | bruteforce,Scan_A:1 | bruteforce:1,False,32,64
+Scan_A | Scan_sU | bruteforce,Scan_A:1 | Scan_sU:1 | bruteforce:1,False,26,78
+Scan_A | Sparta,Scan_A:1 | Sparta:1,False,21,42
+Benign | Scan_A | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,True,15,75
+Benign | Scan_sU | Sparta | bruteforce,Benign:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,True,9,36
+Sparta | bruteforce,Sparta:1 | bruteforce:1,False,9,18
+Benign | Scan_A | Sparta,Benign:1 | Scan_A:1 | Sparta:1,True,7,21
+Scan_A | Sparta | bruteforce,Scan_A:1 | Sparta:1 | bruteforce:1,False,7,21
+Benign | Scan_A | Scan_sU | Sparta,Benign:1 | Scan_A:1 | Scan_sU:1 | Sparta:1,True,6,24
+Scan_A | Scan_sU | Sparta | bruteforce,Scan_A:1 | Scan_sU:1 | Sparta:1 | bruteforce:1,False,4,16
+Scan_sU | Sparta,Scan_sU:1 | Sparta:1,False,4,8
+Scan_A | Scan_sU | Sparta,Scan_A:1 | Scan_sU:1 | Sparta:1,False,3,9
+Benign | Scan_A | Sparta | bruteforce,Benign:1 | Scan_A:1 | Sparta:1 | bruteforce:1,True,2,8
+Benign | Scan_sU | Sparta,Benign:1 | Scan_sU:1 | Sparta:1,True,1,3

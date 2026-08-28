@@ -1,0 +1,29 @@
+{
+  "generated_utc": "2026-07-30T15:41:08.568413+00:00",
+  "analysis": "primary",
+  "lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "source_lock_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\locked_final_configurations.json",
+  "source_integrity_audit_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\audits\\final_evaluation_integrity_summary.json",
+  "mi_configuration_group_count": 16,
+  "seed_count": 5,
+  "seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "mi_fit_scope": "training_only",
+  "new_model_training_performed": false,
+  "new_model_selection_performed": false,
+  "test_predictions_accessed": false,
+  "test_inference_performed": false,
+  "selected_features_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\mi_stability\\selected_features_by_seed.csv",
+  "feature_frequency_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\mi_stability\\feature_selection_frequency.csv",
+  "pairwise_jaccard_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\mi_stability\\pairwise_seed_jaccard.csv",
+  "stability_summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\mi_stability\\mi_stability_summary.csv",
+  "cross_variant_overlap_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\mi_stability\\mi_variant_overlap_by_seed.csv",
+  "manifest_inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\final_results\\bd7c9181e817f3f2\\mi_stability\\mi_manifest_inventory.csv",
+  "stability_summary_sha256": "e1d43cac0378b530f53241dcbdc181d7c814e3802976295d3bbcb3a667275593",
+  "all_checks_passed": true
+}

@@ -1,0 +1,30 @@
+{
+  "generated_utc": "2026-07-22T05:19:32.994667+00:00",
+  "script": "01_audit_dataset_integrity.py",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "pandas": "3.0.3",
+  "numpy": "2.4.6",
+  "seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "tasks": [
+    "binary",
+    "multiclass"
+  ],
+  "legacy_cleaning_reproduced": [
+    "drop exact full-row duplicates before splitting",
+    "replace +/- infinity with missing",
+    "drop all-empty columns"
+  ],
+  "fingerprint_method": "two independent pandas uint64 row hashes (128 bits total)",
+  "limitations": [
+    "This script audits exact feature equality, not distance-based near duplicates.",
+    "Candidate group/time columns require dataset-specific scientific interpretation.",
+    "Any non-zero hash-based label conflict should be verified against exact raw rows before publication."
+  ]
+}

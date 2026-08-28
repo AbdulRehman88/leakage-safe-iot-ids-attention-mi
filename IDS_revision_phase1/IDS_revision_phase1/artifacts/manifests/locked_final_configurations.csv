@@ -1,0 +1,57 @@
+dataset,task_mode,model_family,model_name,candidate_id,hidden_dim,requested_k,effective_k,parameters_json,development_validation_macro_f1,development_validation_balanced_accuracy
+CICIDS,binary,neural,MLP,8dbd513294e3f710,16.0,,,,0.959508881922675,0.9615208128482464
+CICIDS,binary,neural,SHAT,361140ced75e1a10,64.0,,,,0.967436974789916,0.9667649950835792
+CICIDS,binary,neural,SHAT+MI,5d2deb5e2ac0f07d,64.0,100.0,76.0,,0.967436974789916,0.9667649950835792
+CICIDS,binary,neural,SHAT+CA,7801bfa445316546,128.0,,,,0.9783343040186372,0.9785644051130776
+CICIDS,binary,neural,SHAT+CA+MI,9d06a03da8fd3b40,128.0,100.0,76.0,,0.9783343040186372,0.9785644051130776
+CICIDS,binary,classical,RandomForest,ed223a964404d407,,,,"{""max_depth"": 20, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.9932246237571648,0.9931060854364688
+CICIDS,binary,classical,XGBoost,d63bcc6b07bac993,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.1, ""max_depth"": 8, ""min_child_weight"": 1, ""n_estimators"": 300, ""subsample"": 0.8}",0.9972891829655754,0.9970501474926254
+CICIDS,multiclass,neural,MLP,62e9bc7eaa56d598,64.0,,,,0.9252398783938424,0.9773058138442756
+CICIDS,multiclass,neural,SHAT,ba0c254a191097cb,128.0,,,,0.9014510668250452,0.9787205316051468
+CICIDS,multiclass,neural,SHAT+MI,827f4efb0e8bc93b,64.0,50.0,50.0,,0.9298510654442858,0.9676962994270688
+CICIDS,multiclass,neural,SHAT+CA,aa0555e8d9d03c27,128.0,,,,0.9626489487452202,0.9843617920540996
+CICIDS,multiclass,neural,SHAT+CA+MI,3f992f17c5164030,128.0,100.0,76.0,,0.9626489487452202,0.9843617920540996
+CICIDS,multiclass,classical,RandomForest,bdbb1297601971b8,,,,"{""max_depth"": 20, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.9964840641300868,0.997317319432704
+CICIDS,multiclass,classical,XGBoost,36bde5bf9596d611,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.1, ""max_depth"": 8, ""min_child_weight"": 1, ""n_estimators"": 300, ""subsample"": 0.8}",1.0,1.0
+Edge,binary,neural,MLP,e93ee53a44d8b650,64.0,,,,0.9823616295117856,0.9785441617993528
+Edge,binary,neural,SHAT,088ab6ada57aef25,32.0,,,,0.9875144306516856,0.9799359715970568
+Edge,binary,neural,SHAT+MI,ac07a3ec2b606cc5,128.0,50.0,50.0,,0.987536090191868,0.9807839849366976
+Edge,binary,neural,SHAT+CA,4ee7b3f7990b59bf,128.0,,,,0.9883676503005508,0.9810519018824444
+Edge,binary,neural,SHAT+CA+MI,fa023a19f86363d1,128.0,100.0,54.0,,0.9883676503005508,0.9810519018824444
+Edge,binary,classical,RandomForest,df8d5d7a443ddac3,,,,"{""max_depth"": 20, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.988575839888516,0.9811188811188812
+Edge,binary,classical,XGBoost,062c0884d8447e31,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.1, ""max_depth"": 4, ""min_child_weight"": 1, ""n_estimators"": 300, ""subsample"": 0.8}",0.988575839888516,0.9811188811188812
+Edge,multiclass,neural,MLP,e20154e89b3adcf7,128.0,,,,0.8395585300118603,0.8326329836165063
+Edge,multiclass,neural,SHAT,355843f5eb775632,128.0,,,,0.752070061837364,0.7680408758455317
+Edge,multiclass,neural,SHAT+MI,787b5c7ea2e1d49e,32.0,10.0,10.0,,0.8329435004411657,0.8358722768237696
+Edge,multiclass,neural,SHAT+CA,e9dc9326e5d6267f,128.0,,,,0.7573400763507576,0.7609088183837432
+Edge,multiclass,neural,SHAT+CA+MI,0db149849ae85489,128.0,10.0,10.0,,0.866027305076125,0.8661818130518533
+Edge,multiclass,classical,RandomForest,0a18a201c5f6dc7d,,,,"{""max_depth"": 20, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.8725448502887239,0.855515450608896
+Edge,multiclass,classical,XGBoost,0fcee94a601bef78,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 1, ""n_estimators"": 300, ""subsample"": 0.8}",0.910615084306386,0.9100526102612644
+MQTT,binary,neural,MLP,e5f13342b9c15587,32.0,,,,0.9887082993026324,0.990941576227586
+MQTT,binary,neural,SHAT,113251584c914011,64.0,,,,0.9868485464471758,0.9899078064136644
+MQTT,binary,neural,SHAT+MI,bbac440de1b60226,16.0,30.0,30.0,,0.9905742872345548,0.9919753460415072
+MQTT,binary,neural,SHAT+CA,51ffd657c163400b,32.0,,,,0.9891810671064476,0.9844322344322344
+MQTT,binary,neural,SHAT+CA+MI,8318d7c868276521,32.0,50.0,32.0,,0.9891810671064476,0.9844322344322344
+MQTT,binary,classical,RandomForest,9de5ac3a868646e1,,,,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.9987382161902596,0.9981684981684982
+MQTT,binary,classical,XGBoost,719198157887a8ef,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 1, ""n_estimators"": 300, ""subsample"": 0.8}",0.9974821912626868,0.9980504792703276
+MQTT,multiclass,neural,MLP,d00e5c30c1e5bfa0,64.0,,,,0.7772710268696581,0.7802117582834307
+MQTT,multiclass,neural,SHAT,2467473b1dfe8ef2,128.0,,,,0.8296308041955065,0.8271821490038214
+MQTT,multiclass,neural,SHAT+MI,50d237aba0f89a17,128.0,50.0,32.0,,0.8296308041955065,0.8271821490038214
+MQTT,multiclass,neural,SHAT+CA,a537c5478f296ee5,16.0,,,,0.7955264152255075,0.7998469841686565
+MQTT,multiclass,neural,SHAT+CA+MI,d8779a7e8a714c91,32.0,20.0,20.0,,0.8171876575980115,0.8139495482712207
+MQTT,multiclass,classical,RandomForest,67da55b38612d058,,,,"{""max_depth"": 20, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""n_estimators"": 600}",0.8945140022320567,0.904189169760842
+MQTT,multiclass,classical,XGBoost,3bdc0e3e316024b4,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 8, ""min_child_weight"": 1, ""n_estimators"": 300, ""subsample"": 0.8}",0.8969560504204297,0.9083863614580338
+X_IIOTID,binary,neural,MLP,48577abd32696738,128.0,,,,0.997120362365184,0.9968957295102768
+X_IIOTID,binary,neural,SHAT,e2adaef754c6b1d0,32.0,,,,0.9973500415767902,0.9971865962932902
+X_IIOTID,binary,neural,SHAT+MI,c3da8d0ef9fd13ef,128.0,50.0,50.0,,0.9974274349882392,0.997447868956728
+X_IIOTID,binary,neural,SHAT+CA,b8b387ab2034787a,32.0,,,,0.9974268710182316,0.9973383242439946
+X_IIOTID,binary,neural,SHAT+CA+MI,fcb1d779b9e97ca5,128.0,50.0,50.0,,0.9976565130203968,0.9976428841160996
+X_IIOTID,binary,classical,RandomForest,d116ff2dc981a6ee,,,,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 600}",0.9997962185235127,0.9997825310157076
+X_IIOTID,binary,classical,XGBoost,5c9da33da2ac4d7f,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 8, ""min_child_weight"": 1, ""n_estimators"": 600, ""subsample"": 0.8}",0.9997707426989352,0.9997502124842615
+X_IIOTID,multiclass,neural,MLP,30f5e5effc3a3c8e,128.0,,,,0.9469023699645374,0.9930868536859804
+X_IIOTID,multiclass,neural,SHAT,519e31e3b4fffc7c,32.0,,,,0.9534411347749828,0.991794017619216
+X_IIOTID,multiclass,neural,SHAT+MI,1a202d7a39a85d80,64.0,50.0,50.0,,0.9741390382205704,0.98103372137718
+X_IIOTID,multiclass,neural,SHAT+CA,6995799d960cb6f9,16.0,,,,0.9533958225478244,0.9927343201833312
+X_IIOTID,multiclass,neural,SHAT+CA+MI,686015e371aec7d1,64.0,50.0,50.0,,0.9727165343179972,0.9793033304783472
+X_IIOTID,multiclass,classical,RandomForest,c0a4c4106a323870,,,,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.9981851841310024,0.9990189522213848
+X_IIOTID,multiclass,classical,XGBoost,4f5fbac2430ba8df,,,,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.1, ""max_depth"": 8, ""min_child_weight"": 1, ""n_estimators"": 600, ""subsample"": 0.8}",0.9980481144499208,0.9998086650221304

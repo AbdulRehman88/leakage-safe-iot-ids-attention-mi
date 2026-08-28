@@ -1,0 +1,22 @@
+.idea/
+.vscode/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+configs/config.local.yaml
+data/
+outputs/logs/
+outputs/tmp/
+artifacts/checkpoints/
+.env
+
+# Generated experiment artifacts; retain only provenance manifests
+artifacts/**
+!artifacts/manifests/
+!artifacts/manifests/**
+
+outputs/final_results/bd7c9181e817f3f2/controlled_gpu_memory_benchmark/dac0111d877799db/
+
+artifacts/manifests/visual_style/existing_figure_inventory.csv

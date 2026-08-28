@@ -1,0 +1,1491 @@
+{
+  "generated_utc": "2026-07-29T16:54:41.436607+00:00",
+  "lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "schema_version": 1,
+  "purpose": "Immutable validation-selected configurations for final five-seed evaluation",
+  "development_seed": 42,
+  "split_policy": "group_contained_identical_features",
+  "selection_metric": "validation_macro_f1",
+  "test_metrics_used_for_selection": false,
+  "final_seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "neural_training_protocol": {
+    "batch_size": 256,
+    "maximum_epochs": 100,
+    "early_stopping_patience": 12,
+    "early_stopping_min_delta": 1e-05,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 5.0,
+    "num_workers": 0,
+    "device": "auto",
+    "early_stopping_metric": "validation_loss",
+    "class_weight_scope": "training_only"
+  },
+  "configuration_count": 56,
+  "source_files": [
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/CICIDS/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "82c040ae583cb2b79fd8a5fc25b2afc3d50c93f0d2759f27b19d0985eb03d7cf"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/CICIDS/binary/development_seed_42/selection_manifest.json",
+      "sha256": "57b9ee06c4c595e32bb2bfbd22c7c8e093579e33abf71dd91f912cb2c390ef64"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/CICIDS/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "47a22381ffa48fb2f5282d5012e220a8b24c626b55155e55a510a0dff3015b96"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/CICIDS/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "6c88232dde19f448a201ac20ca38885ec89e271f3cf7b09869812f91649b62bc"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/Edge/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "0c0ab2ff8ec545aab2d8d1aa719a39a40cadbcf24e0c68b24f21c4d142e8518c"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/Edge/binary/development_seed_42/selection_manifest.json",
+      "sha256": "31ec472dc18f4724279d273d271f97bd482929abd5a42733a8b233e03de6f7c7"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/Edge/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "102c42b2e7f99badcac6507740f2cf667c39a39656ff8344c3dd1d5924c4b1ee"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/Edge/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "ceeed08a0757f490b338e061652035965bba9564c442c1e871f6f3cbceae544e"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/MQTT/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "396766daf4325641e767ea480bd784cd4e7669aa55f6aafd3158e463d594a3e9"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/MQTT/binary/development_seed_42/selection_manifest.json",
+      "sha256": "54d1e6f8ef9caa01619a913aa5aec4b493f47149c28c9fb6c9faaa39d991ea3f"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/MQTT/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "32a06f1f24a4f02e8fd8f352f61eee762bf6ec9b3b3692fd24e7a5fca2c5158f"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/MQTT/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "78d66dd07b08246e0bb737920728d390ef36558615ad4db29dadf0e1dcaca379"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/X_IIOTID/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "878f1f5ad2fa88037f1f9fb32dc22ae398d4bffea01945347fa48ac55b175129"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/X_IIOTID/binary/development_seed_42/selection_manifest.json",
+      "sha256": "0eaad11a737b6da8f9dbc78b429e624f22e6a3fb16fbbe561fafe32eea038532"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "7723f388d44bf249dabd9593f6240e0c0393c713708287328e2c99613d903644"
+    },
+    {
+      "path": "outputs/selection/classical/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "ffd9d263619184837883834540ec6050339c1e012eeabce5aab942322417c925"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/CICIDS/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "ab465dccbe8dccca33bb061183b9fad30f4c38bc3fa9c383ffcbf3de9584fa02"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/CICIDS/binary/development_seed_42/selection_manifest.json",
+      "sha256": "b2062b02ca1989608fdea3756b5b5a5d5162cf9ea989682d6b055c3b73e884a8"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/CICIDS/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "32ed21deecbe148de94c36da8dd3e9dd64f3f027ba7d23f103edc61191d57e51"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/CICIDS/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "3adda8acb5969f767cbda82b2db31bb8c6ff931c85d2949a814436820b6a96b5"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/Edge/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "639a4cb7e3b1accf30128ed040c22a6b93b38da3f90a6e664715f8e6d4063ee4"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/Edge/binary/development_seed_42/selection_manifest.json",
+      "sha256": "09e8607013c3f532a6caa4542b4764b5e3580358cc859ed6d7c04d41505a9355"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/Edge/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "670ca3978dab68647bdc0ce71b6f0d43d646bd39c2a91d4413f1008e76537f60"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/Edge/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "c8456576911f96779168ad040591ebaf01e3df99e7b68db043c8ff91eb7cf5a1"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/MQTT/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "674e181de650d79d6650d5b81e8caea486e6dd1712177795235360470ef11565"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/MQTT/binary/development_seed_42/selection_manifest.json",
+      "sha256": "f485ec6b6076f88a5904a62280a266904854dd89449e79aa9026935a6ce49ba4"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/MQTT/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "73199efa080829618cf77d22c113c0a3cad8226a5d95a8911c783dc55d367e9e"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/MQTT/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "f888ffa667e75088b6a82b57add4300f1c0ccb4bcf32220eca1826bfe7ca7f8c"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/X_IIOTID/binary/development_seed_42/selected_configurations.csv",
+      "sha256": "f06ab72118590eaac6c6fca778bafc2c25b6787a781d25bd169befc331f7fe02"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/X_IIOTID/binary/development_seed_42/selection_manifest.json",
+      "sha256": "e962a53224411d2b434e6282945d3e40aff95cd428bca8325876cccfe45298eb"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/selected_configurations.csv",
+      "sha256": "ad15ef394a26af7bc1c0dff0649dd1c58fc451335a4e31c45b1a5a8863e60ef1"
+    },
+    {
+      "path": "outputs/selection/neural/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/selection_manifest.json",
+      "sha256": "69029e8c545f110bff90b8a807aeec357fc10e378e69aab785e3227bf369a2e8"
+    }
+  ],
+  "configurations": [
+    {
+      "dataset": "CICIDS",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "8dbd513294e3f710",
+      "hyperparameters": {
+        "hidden_dim": 16,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.959508881922675,
+        "balanced_accuracy": 0.9615208128482464,
+        "validation_loss": 0.0859097189480258
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/8dbd513294e3f710/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/8dbd513294e3f710/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "361140ced75e1a10",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.967436974789916,
+        "balanced_accuracy": 0.9667649950835792,
+        "validation_loss": 0.0878844374930986
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/361140ced75e1a10/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/361140ced75e1a10/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "5d2deb5e2ac0f07d",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 100,
+        "effective_k": 76
+      },
+      "development_validation": {
+        "macro_f1": 0.967436974789916,
+        "balanced_accuracy": 0.9667649950835792,
+        "validation_loss": 0.0878844374930986
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/5d2deb5e2ac0f07d/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/5d2deb5e2ac0f07d/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "7801bfa445316546",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9783343040186372,
+        "balanced_accuracy": 0.9785644051130776,
+        "validation_loss": 0.0790905159327291
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/7801bfa445316546/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/7801bfa445316546/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "9d06a03da8fd3b40",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 100,
+        "effective_k": 76
+      },
+      "development_validation": {
+        "macro_f1": 0.9783343040186372,
+        "balanced_accuracy": 0.9785644051130776,
+        "validation_loss": 0.0790905159327291
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/9d06a03da8fd3b40/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/9d06a03da8fd3b40/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "ed223a964404d407",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.9932246237571648,
+        "balanced_accuracy": 0.9931060854364688
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/ed223a964404d407/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/ed223a964404d407/model.joblib"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "d63bcc6b07bac993",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.1,
+        "max_depth": 8,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.9972891829655754,
+        "balanced_accuracy": 0.9970501474926254
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/d63bcc6b07bac993/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/binary/development_seed_42/d63bcc6b07bac993/model.joblib"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "62e9bc7eaa56d598",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9252398783938424,
+        "balanced_accuracy": 0.9773058138442756,
+        "validation_loss": 0.0842766386442999
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/62e9bc7eaa56d598/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/62e9bc7eaa56d598/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "ba0c254a191097cb",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9014510668250452,
+        "balanced_accuracy": 0.9787205316051468,
+        "validation_loss": 0.0724812853319287
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/ba0c254a191097cb/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/ba0c254a191097cb/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "827f4efb0e8bc93b",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 50
+      },
+      "development_validation": {
+        "macro_f1": 0.9298510654442858,
+        "balanced_accuracy": 0.9676962994270688,
+        "validation_loss": 0.1035850888286111
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/827f4efb0e8bc93b/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/827f4efb0e8bc93b/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "aa0555e8d9d03c27",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9626489487452202,
+        "balanced_accuracy": 0.9843617920540996,
+        "validation_loss": 0.0502191512603538
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/aa0555e8d9d03c27/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/aa0555e8d9d03c27/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "3f992f17c5164030",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 100,
+        "effective_k": 76
+      },
+      "development_validation": {
+        "macro_f1": 0.9626489487452202,
+        "balanced_accuracy": 0.9843617920540996,
+        "validation_loss": 0.0502191512603538
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/3f992f17c5164030/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/3f992f17c5164030/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "bdbb1297601971b8",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.9964840641300868,
+        "balanced_accuracy": 0.997317319432704
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/bdbb1297601971b8/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/bdbb1297601971b8/model.joblib"
+      }
+    },
+    {
+      "dataset": "CICIDS",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "36bde5bf9596d611",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.1,
+        "max_depth": 8,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/36bde5bf9596d611/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/CICIDS/multiclass/development_seed_42/36bde5bf9596d611/model.joblib"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "e93ee53a44d8b650",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9823616295117856,
+        "balanced_accuracy": 0.9785441617993528,
+        "validation_loss": 0.0541449823903266
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/e93ee53a44d8b650/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/e93ee53a44d8b650/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "088ab6ada57aef25",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9875144306516856,
+        "balanced_accuracy": 0.9799359715970568,
+        "validation_loss": 0.0302829279693366
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/088ab6ada57aef25/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/088ab6ada57aef25/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "ac07a3ec2b606cc5",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 50
+      },
+      "development_validation": {
+        "macro_f1": 0.987536090191868,
+        "balanced_accuracy": 0.9807839849366976,
+        "validation_loss": 0.0464207235958527
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/ac07a3ec2b606cc5/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/ac07a3ec2b606cc5/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "4ee7b3f7990b59bf",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9883676503005508,
+        "balanced_accuracy": 0.9810519018824444,
+        "validation_loss": 0.0296511347049102
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/4ee7b3f7990b59bf/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/4ee7b3f7990b59bf/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "fa023a19f86363d1",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 100,
+        "effective_k": 54
+      },
+      "development_validation": {
+        "macro_f1": 0.9883676503005508,
+        "balanced_accuracy": 0.9810519018824444,
+        "validation_loss": 0.0296511347049102
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/fa023a19f86363d1/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/fa023a19f86363d1/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "df8d5d7a443ddac3",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.988575839888516,
+        "balanced_accuracy": 0.9811188811188812
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/df8d5d7a443ddac3/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/df8d5d7a443ddac3/model.joblib"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "062c0884d8447e31",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.1,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.988575839888516,
+        "balanced_accuracy": 0.9811188811188812
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/062c0884d8447e31/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/062c0884d8447e31/model.joblib"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "e20154e89b3adcf7",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.8395585300118603,
+        "balanced_accuracy": 0.8326329836165063,
+        "validation_loss": 0.7595869861520765
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e20154e89b3adcf7/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e20154e89b3adcf7/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "355843f5eb775632",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.752070061837364,
+        "balanced_accuracy": 0.7680408758455317,
+        "validation_loss": 1.6365701796785308
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/355843f5eb775632/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/355843f5eb775632/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "787b5c7ea2e1d49e",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 10,
+        "effective_k": 10
+      },
+      "development_validation": {
+        "macro_f1": 0.8329435004411657,
+        "balanced_accuracy": 0.8358722768237696,
+        "validation_loss": 0.4362443727092475
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/787b5c7ea2e1d49e/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/787b5c7ea2e1d49e/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "e9dc9326e5d6267f",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.7573400763507576,
+        "balanced_accuracy": 0.7609088183837432,
+        "validation_loss": 1.7712447735503032
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e9dc9326e5d6267f/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e9dc9326e5d6267f/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "0db149849ae85489",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 10,
+        "effective_k": 10
+      },
+      "development_validation": {
+        "macro_f1": 0.866027305076125,
+        "balanced_accuracy": 0.8661818130518533,
+        "validation_loss": 0.3458762247950894
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0db149849ae85489/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0db149849ae85489/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "0a18a201c5f6dc7d",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.8725448502887239,
+        "balanced_accuracy": 0.855515450608896
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0a18a201c5f6dc7d/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0a18a201c5f6dc7d/model.joblib"
+      }
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "0fcee94a601bef78",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.910615084306386,
+        "balanced_accuracy": 0.9100526102612644
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0fcee94a601bef78/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0fcee94a601bef78/model.joblib"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "e5f13342b9c15587",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9887082993026324,
+        "balanced_accuracy": 0.990941576227586,
+        "validation_loss": 0.0466313679605168
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/e5f13342b9c15587/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/e5f13342b9c15587/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "113251584c914011",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9868485464471758,
+        "balanced_accuracy": 0.9899078064136644,
+        "validation_loss": 0.0500277459944413
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/113251584c914011/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/113251584c914011/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "bbac440de1b60226",
+      "hyperparameters": {
+        "hidden_dim": 16,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 30,
+        "effective_k": 30
+      },
+      "development_validation": {
+        "macro_f1": 0.9905742872345548,
+        "balanced_accuracy": 0.9919753460415072,
+        "validation_loss": 0.0301289250153569
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/bbac440de1b60226/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/bbac440de1b60226/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "51ffd657c163400b",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9891810671064476,
+        "balanced_accuracy": 0.9844322344322344,
+        "validation_loss": 0.0318521181540231
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/51ffd657c163400b/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/51ffd657c163400b/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "8318d7c868276521",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 32
+      },
+      "development_validation": {
+        "macro_f1": 0.9891810671064476,
+        "balanced_accuracy": 0.9844322344322344,
+        "validation_loss": 0.0318521181540231
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/8318d7c868276521/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/8318d7c868276521/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "9de5ac3a868646e1",
+      "hyperparameters": {
+        "max_depth": null,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.9987382161902596,
+        "balanced_accuracy": 0.9981684981684982
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/9de5ac3a868646e1/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/9de5ac3a868646e1/model.joblib"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "719198157887a8ef",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.9974821912626868,
+        "balanced_accuracy": 0.9980504792703276
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/719198157887a8ef/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/719198157887a8ef/model.joblib"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "d00e5c30c1e5bfa0",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.7772710268696581,
+        "balanced_accuracy": 0.7802117582834307,
+        "validation_loss": 0.2978627049271437
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d00e5c30c1e5bfa0/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d00e5c30c1e5bfa0/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "2467473b1dfe8ef2",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.8296308041955065,
+        "balanced_accuracy": 0.8271821490038214,
+        "validation_loss": 0.267685188626262
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/2467473b1dfe8ef2/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/2467473b1dfe8ef2/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "50d237aba0f89a17",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 32
+      },
+      "development_validation": {
+        "macro_f1": 0.8296308041955065,
+        "balanced_accuracy": 0.8271821490038214,
+        "validation_loss": 0.267685188626262
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/50d237aba0f89a17/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/50d237aba0f89a17/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "a537c5478f296ee5",
+      "hyperparameters": {
+        "hidden_dim": 16,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.7955264152255075,
+        "balanced_accuracy": 0.7998469841686565,
+        "validation_loss": 0.2741824853951004
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/a537c5478f296ee5/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/a537c5478f296ee5/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "d8779a7e8a714c91",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 20,
+        "effective_k": 20
+      },
+      "development_validation": {
+        "macro_f1": 0.8171876575980115,
+        "balanced_accuracy": 0.8139495482712207,
+        "validation_loss": 0.2558830319388978
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d8779a7e8a714c91/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d8779a7e8a714c91/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "67da55b38612d058",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 600
+      },
+      "development_validation": {
+        "macro_f1": 0.8945140022320567,
+        "balanced_accuracy": 0.904189169760842
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/67da55b38612d058/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/67da55b38612d058/model.joblib"
+      }
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "3bdc0e3e316024b4",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 8,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.8969560504204297,
+        "balanced_accuracy": 0.9083863614580338
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/3bdc0e3e316024b4/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/3bdc0e3e316024b4/model.joblib"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "48577abd32696738",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.997120362365184,
+        "balanced_accuracy": 0.9968957295102768,
+        "validation_loss": 0.0078630254541241
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/48577abd32696738/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/48577abd32696738/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "e2adaef754c6b1d0",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9973500415767902,
+        "balanced_accuracy": 0.9971865962932902,
+        "validation_loss": 0.0071830541656397
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/e2adaef754c6b1d0/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/e2adaef754c6b1d0/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "c3da8d0ef9fd13ef",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 50
+      },
+      "development_validation": {
+        "macro_f1": 0.9974274349882392,
+        "balanced_accuracy": 0.997447868956728,
+        "validation_loss": 0.0078862000416824
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/c3da8d0ef9fd13ef/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/c3da8d0ef9fd13ef/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "b8b387ab2034787a",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9974268710182316,
+        "balanced_accuracy": 0.9973383242439946,
+        "validation_loss": 0.007231639823119
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/b8b387ab2034787a/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/b8b387ab2034787a/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "fcb1d779b9e97ca5",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 50
+      },
+      "development_validation": {
+        "macro_f1": 0.9976565130203968,
+        "balanced_accuracy": 0.9976428841160996,
+        "validation_loss": 0.0072441733399613
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/fcb1d779b9e97ca5/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/fcb1d779b9e97ca5/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "d116ff2dc981a6ee",
+      "hyperparameters": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "n_estimators": 600
+      },
+      "development_validation": {
+        "macro_f1": 0.9997962185235127,
+        "balanced_accuracy": 0.9997825310157076
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/d116ff2dc981a6ee/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/d116ff2dc981a6ee/model.joblib"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "binary",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "5c9da33da2ac4d7f",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 8,
+        "min_child_weight": 1,
+        "n_estimators": 600,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.9997707426989352,
+        "balanced_accuracy": 0.9997502124842615
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/5c9da33da2ac4d7f/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/binary/development_seed_42/5c9da33da2ac4d7f/model.joblib"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "30f5e5effc3a3c8e",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9469023699645374,
+        "balanced_accuracy": 0.9930868536859804,
+        "validation_loss": 0.0305834589327322
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/30f5e5effc3a3c8e/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/30f5e5effc3a3c8e/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "519e31e3b4fffc7c",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9534411347749828,
+        "balanced_accuracy": 0.991794017619216,
+        "validation_loss": 0.0294698007707234
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/519e31e3b4fffc7c/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/519e31e3b4fffc7c/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "1a202d7a39a85d80",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 50
+      },
+      "development_validation": {
+        "macro_f1": 0.9741390382205704,
+        "balanced_accuracy": 0.98103372137718,
+        "validation_loss": 0.0344420735721188
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/1a202d7a39a85d80/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/1a202d7a39a85d80/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "6995799d960cb6f9",
+      "hyperparameters": {
+        "hidden_dim": 16,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9533958225478244,
+        "balanced_accuracy": 0.9927343201833312,
+        "validation_loss": 0.0316976221781134
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/6995799d960cb6f9/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/6995799d960cb6f9/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "686015e371aec7d1",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 50
+      },
+      "development_validation": {
+        "macro_f1": 0.9727165343179972,
+        "balanced_accuracy": 0.9793033304783472,
+        "validation_loss": 0.0340335229163055
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/686015e371aec7d1/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/686015e371aec7d1/model_checkpoint.pt"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "c0a4c4106a323870",
+      "hyperparameters": {
+        "max_depth": null,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.9981851841310024,
+        "balanced_accuracy": 0.9990189522213848
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/c0a4c4106a323870/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/c0a4c4106a323870/model.joblib"
+      }
+    },
+    {
+      "dataset": "X_IIOTID",
+      "task_mode": "multiclass",
+      "split_policy": "group_contained_identical_features",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "4f5fbac2430ba8df",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.1,
+        "max_depth": 8,
+        "min_child_weight": 1,
+        "n_estimators": 600,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.9980481144499208,
+        "balanced_accuracy": 0.9998086650221304
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/4f5fbac2430ba8df/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/X_IIOTID/multiclass/development_seed_42/4f5fbac2430ba8df/model.joblib"
+      }
+    }
+  ]
+}

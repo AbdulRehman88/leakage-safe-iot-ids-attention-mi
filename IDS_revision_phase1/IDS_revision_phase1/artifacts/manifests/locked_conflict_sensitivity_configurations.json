@@ -1,0 +1,1158 @@
+{
+  "generated_utc": "2026-07-30T08:08:31.713680+00:00",
+  "lock_sha256": "3b005ee5b128f0ab8443edff36e84b1426aa7038cd91f7a6953b51e8fcecd286",
+  "schema_version": 1,
+  "purpose": "Locked conflicting-label feature-group exclusion sensitivity analysis",
+  "source_primary_lock_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\manifests\\locked_final_configurations.json",
+  "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+  "sensitivity_policy": "exclude_conflicting_groups",
+  "sensitivity_datasets": [
+    "Edge",
+    "MQTT"
+  ],
+  "tasks": [
+    "binary",
+    "multiclass"
+  ],
+  "seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "configuration_count": 28,
+  "expected_run_count": 140,
+  "hyperparameter_source": "primary_validation_selected_configurations",
+  "additional_validation_search_performed": false,
+  "retuning_performed": false,
+  "test_metrics_used_for_selection": false,
+  "source_artifacts": [
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_123\\mi_manifest.json",
+      "sha256": "3ed32cd2c0442dcf7d88b9d35a3a12810f79df3f0854f168ba25573d55ea66c2"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_123\\mi_manifest.json",
+      "sha256": "3ed32cd2c0442dcf7d88b9d35a3a12810f79df3f0854f168ba25573d55ea66c2"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_2024\\mi_manifest.json",
+      "sha256": "537d72afe4e064b1530aef2751decdc124cb9905312140b488328fe57e50f6c2"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_2024\\mi_manifest.json",
+      "sha256": "537d72afe4e064b1530aef2751decdc124cb9905312140b488328fe57e50f6c2"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_3407\\mi_manifest.json",
+      "sha256": "dc42ca900c98c24c5205bfab8a5dd31b1ff2d4b78c8602afdffa8024fa81c365"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_3407\\mi_manifest.json",
+      "sha256": "dc42ca900c98c24c5205bfab8a5dd31b1ff2d4b78c8602afdffa8024fa81c365"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_42\\mi_manifest.json",
+      "sha256": "308deff35fda7b2e01117b0ea2f3eca5d4d0fa4b50311ec44503a1daa38fb062"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_42\\mi_manifest.json",
+      "sha256": "308deff35fda7b2e01117b0ea2f3eca5d4d0fa4b50311ec44503a1daa38fb062"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_7777\\mi_manifest.json",
+      "sha256": "212cbe40d8bfbdce50c4ac36e6a3c3b18ca9fb85fab60cc7a621e4028809ba36"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\binary\\seed_7777\\mi_manifest.json",
+      "sha256": "212cbe40d8bfbdce50c4ac36e6a3c3b18ca9fb85fab60cc7a621e4028809ba36"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_123\\mi_manifest.json",
+      "sha256": "75ed69ea0f9f6bad8eb1338b157b2d6423211e0d0632473685754d5bf45f403d"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_123\\mi_manifest.json",
+      "sha256": "75ed69ea0f9f6bad8eb1338b157b2d6423211e0d0632473685754d5bf45f403d"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_2024\\mi_manifest.json",
+      "sha256": "415cd8e9d024a240a36d07d3934c4f701c258bd009d004c551feaea951b94eca"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_2024\\mi_manifest.json",
+      "sha256": "415cd8e9d024a240a36d07d3934c4f701c258bd009d004c551feaea951b94eca"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_3407\\mi_manifest.json",
+      "sha256": "b3583b50599ad64a40ec73e80904e819d12dea770524c52d7a92c4ad12debb7e"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_3407\\mi_manifest.json",
+      "sha256": "b3583b50599ad64a40ec73e80904e819d12dea770524c52d7a92c4ad12debb7e"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_42\\mi_manifest.json",
+      "sha256": "dc1f56ea8e6bbf03ef2b7d896da9cf5fdec4cb44be5e9dce411700be6fac7df9"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_42\\mi_manifest.json",
+      "sha256": "dc1f56ea8e6bbf03ef2b7d896da9cf5fdec4cb44be5e9dce411700be6fac7df9"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_7777\\mi_manifest.json",
+      "sha256": "14b14be7004dc7ab49bd9e611fb74f3c78214237df8e8bee9a070e0ea58565de"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\Edge\\multiclass\\seed_7777\\mi_manifest.json",
+      "sha256": "14b14be7004dc7ab49bd9e611fb74f3c78214237df8e8bee9a070e0ea58565de"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_123\\mi_manifest.json",
+      "sha256": "d90b53a30e3f3111a5f0c98181993e3493913dcaff90b1539f65a9c12cb26a58"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_123\\mi_manifest.json",
+      "sha256": "d90b53a30e3f3111a5f0c98181993e3493913dcaff90b1539f65a9c12cb26a58"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_2024\\mi_manifest.json",
+      "sha256": "a4fe540efdc1045fe02f1ac7e2bb76f45fdab18effcedd669e260040045cbd23"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_2024\\mi_manifest.json",
+      "sha256": "a4fe540efdc1045fe02f1ac7e2bb76f45fdab18effcedd669e260040045cbd23"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_3407\\mi_manifest.json",
+      "sha256": "a5e610e5abdcad4f63ac18b8f016a2c163ea1f0a0cfecec3afa8261ccf6ba4ec"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_3407\\mi_manifest.json",
+      "sha256": "a5e610e5abdcad4f63ac18b8f016a2c163ea1f0a0cfecec3afa8261ccf6ba4ec"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_42\\mi_manifest.json",
+      "sha256": "6e12f3c3fc098b3e5af0627151410b5a66eb64a7209c705982ff5889bc78df64"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_42\\mi_manifest.json",
+      "sha256": "6e12f3c3fc098b3e5af0627151410b5a66eb64a7209c705982ff5889bc78df64"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_7777\\mi_manifest.json",
+      "sha256": "58f2ae35842bb27188cbfbb89c19061c801300f40bd846452271b0d0b12293d1"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\binary\\seed_7777\\mi_manifest.json",
+      "sha256": "58f2ae35842bb27188cbfbb89c19061c801300f40bd846452271b0d0b12293d1"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_123\\mi_manifest.json",
+      "sha256": "1c19cbc08fa4dd9540d4f811a19ea43bf4edeb09842afc638db8272a24cc40a3"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_123\\mi_manifest.json",
+      "sha256": "1c19cbc08fa4dd9540d4f811a19ea43bf4edeb09842afc638db8272a24cc40a3"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_2024\\mi_manifest.json",
+      "sha256": "c075845d96120a5f8e53a13b349a00c06165fb133c107fe338122ee5fa40d849"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_2024\\mi_manifest.json",
+      "sha256": "c075845d96120a5f8e53a13b349a00c06165fb133c107fe338122ee5fa40d849"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_3407\\mi_manifest.json",
+      "sha256": "94eb9d810eeb64c56b614d9243d7da13f3d4cdc19041d4268839ddf3363eb8db"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_3407\\mi_manifest.json",
+      "sha256": "94eb9d810eeb64c56b614d9243d7da13f3d4cdc19041d4268839ddf3363eb8db"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_42\\mi_manifest.json",
+      "sha256": "95496d8d0f9fc00e118a405e671cbb33b456c053d72dd235018e60faf2295e16"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_42\\mi_manifest.json",
+      "sha256": "95496d8d0f9fc00e118a405e671cbb33b456c053d72dd235018e60faf2295e16"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_7777\\mi_manifest.json",
+      "sha256": "67584a9e3ddcc0b2a681a0fd174be2c8bf55a3367e9daec772ccd31202f63d72"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\feature_selection\\mutual_information\\exclude_conflicting_groups\\MQTT\\multiclass\\seed_7777\\mi_manifest.json",
+      "sha256": "67584a9e3ddcc0b2a681a0fd174be2c8bf55a3367e9daec772ccd31202f63d72"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_123.csv",
+      "sha256": "cf784d6d419f69caf9e5df49f47ea7b64e731489ef79b6d20665ffebe96dc491"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_123.json",
+      "sha256": "a0808a236c1c13fbf6070353a0738e43b18c9024c5500b79895e79ba4ae917d3"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_2024.csv",
+      "sha256": "5980a18aa2ee336d27636ade971ba59fdf50651e5d3d1d2e68cefacf271a88be"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_2024.json",
+      "sha256": "7b347b19ded4d5d9284d8a0bdc9636257d15a234bb22c92530ae2bd7250c608e"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_3407.csv",
+      "sha256": "c1fb2e324690256ec152f179d2ab2e2bf3fd91dbec3ed99409d93203b32a7e43"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_3407.json",
+      "sha256": "d9920359865f39e24c87f116b49faea3247d8b21e39d4b16ef3cd50260a9a11e"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_42.csv",
+      "sha256": "922c600f9e7040003621b15b3301f30491aaa237780a8105ddef7052f9e838fe"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_42.json",
+      "sha256": "d2e12cca2f0c0de623a11ba38b8ecfd3d6985fcfad250ef2f9c95dca55935701"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_7777.csv",
+      "sha256": "c3963b3ccbcc7b656a983e552fd27974f405c66cee9d90ba83609382d2fc6c71"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\binary\\split_seed_7777.json",
+      "sha256": "31e2ddfcb545791c8b22ec979afa46338b5959c3a40c8ce8409c63063536b886"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_123.csv",
+      "sha256": "430107d6743316a5132a248aebe5c694735325f9b600e5e73a8d88c38c8c5ff9"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_123.json",
+      "sha256": "139a0c89cf0eda4be3afe30b2d3d1d571324af9a9c8014ead540e24dc4019ac6"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_2024.csv",
+      "sha256": "25e12e8d0c5976a8e5c16e2781a648f7bf2bf7e7cab69b007c44f3befd99d7a7"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_2024.json",
+      "sha256": "b35a39f32c769472b8641c6e26e27c4efa796a725efca2426cfe2b22c2288a56"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_3407.csv",
+      "sha256": "b991c6ba82faca3f27c1fce2c5bb64398d1f26d6362b7e1f0b3f7b1232dbcde8"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_3407.json",
+      "sha256": "658873f2f48536f71e93479cc007335710246dd77d9818af4feacd84ae0e22bf"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_42.csv",
+      "sha256": "8b40bd6352b2c405ba929e8843fe6164bcc930e46072ea80a8e362f47fc98e90"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_42.json",
+      "sha256": "138311840bff6d20f8a190561fdae7ddcfdfcdabbb36f897465487f998aa066c"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_7777.csv",
+      "sha256": "e5e819ee00e6c7e81d8f6802d3ce273495214ef8c4223de708276534979c7fe2"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\Edge\\multiclass\\split_seed_7777.json",
+      "sha256": "37577d97c36895e1e809233f17e7416ba67da71752885ade9a4cb4c494db6ed3"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_123.csv",
+      "sha256": "540abb1090cfd6b9da938340e8214d034a0e8ae40f3eab5aa4e38b71798f4261"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_123.json",
+      "sha256": "6688021ea40b83888ea03e0c2c481043f1655d02d5a31af557d0c696a483fb76"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_2024.csv",
+      "sha256": "40aa0e4bc687faa42060bd930b24a22a041ff7dcef8803baf76ad7f83209af79"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_2024.json",
+      "sha256": "755deb98f3b28109e9033b764de1fe862f39cbe7471943199f76b2ab69acc1a7"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_3407.csv",
+      "sha256": "518b4e8335c0beb5c7c538348b520c810daa302d961fe752dd6ef6fd1741777f"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_3407.json",
+      "sha256": "ac1f781a57365900d04eba732a43cc814960b5554fe02f68054df2f0b87ed5cb"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_42.csv",
+      "sha256": "9447a885e2771b766f8ccc9b0b11077c116d08d1df405a8afcc7693a44d861b0"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_42.json",
+      "sha256": "2b4b58355d23b787af574ce3f0a62ba48a02db662aa3d5793b1fdce436d2e58f"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_7777.csv",
+      "sha256": "31f0e2768000f84cf738db6181f54e69a5db29dd747f0c4a99e94a6d1142b6fd"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\binary\\split_seed_7777.json",
+      "sha256": "f03369813afca819e2f576c4586e82bbcf3c205eba8d79068a67e9ad2a9ccc7b"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_123.csv",
+      "sha256": "5c2b7877516401dea01ae1ae78835f8a3d6428a696e98ce28aa935e9949b7916"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_123.json",
+      "sha256": "7cfa4585f98589327c5923cb4948067ca6038a1161a586c0083b5b00530e0960"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_2024.csv",
+      "sha256": "9cae4faa847988a580a914dfa2352e8fd075839ad3569f24186b87a1802953f8"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_2024.json",
+      "sha256": "af03a325f781037c9637f5919d04aa55b3fd1b4276598b8633b7281c7e15b912"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_3407.csv",
+      "sha256": "b8886ec76b824a48cfea25aec63145ebb166d0a38e9038b5c9656d8ee5eadf67"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_3407.json",
+      "sha256": "98b1fb940c623c8e142717fd8f0e5323c1de57a52297eaedb9628dc30b22a964"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_42.csv",
+      "sha256": "2891d5decf9fe7a5e9fe5712bd2a26888ea3cb8aff9938433a0a597c76ec7bbb"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_42.json",
+      "sha256": "b3fa82bf6d6998ad1e88768fd7165385637a8214a6767a3c977166860fd76504"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_7777.csv",
+      "sha256": "ba3beb8ee1691ddb0febe2dea21a61d31a1bc7f925109202701d38c7ab47afc1"
+    },
+    {
+      "path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\artifacts\\splits\\exclude_conflicting_groups\\MQTT\\multiclass\\split_seed_7777.json",
+      "sha256": "3f349194250e156d8e627f923908eb512a3945f6cc1a5dfb94be03db63b48ef5"
+    }
+  ],
+  "configurations": [
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "e93ee53a44d8b650",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9823616295117856,
+        "balanced_accuracy": 0.9785441617993528,
+        "validation_loss": 0.0541449823903266
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/e93ee53a44d8b650/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/e93ee53a44d8b650/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "088ab6ada57aef25",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9875144306516856,
+        "balanced_accuracy": 0.9799359715970568,
+        "validation_loss": 0.0302829279693366
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/088ab6ada57aef25/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/088ab6ada57aef25/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "ac07a3ec2b606cc5",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 50
+      },
+      "development_validation": {
+        "macro_f1": 0.987536090191868,
+        "balanced_accuracy": 0.9807839849366976,
+        "validation_loss": 0.0464207235958527
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/ac07a3ec2b606cc5/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/ac07a3ec2b606cc5/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "4ee7b3f7990b59bf",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9883676503005508,
+        "balanced_accuracy": 0.9810519018824444,
+        "validation_loss": 0.0296511347049102
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/4ee7b3f7990b59bf/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/4ee7b3f7990b59bf/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "fa023a19f86363d1",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 100,
+        "effective_k": 54
+      },
+      "development_validation": {
+        "macro_f1": 0.9883676503005508,
+        "balanced_accuracy": 0.9810519018824444,
+        "validation_loss": 0.0296511347049102
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/fa023a19f86363d1/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/fa023a19f86363d1/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "df8d5d7a443ddac3",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.988575839888516,
+        "balanced_accuracy": 0.9811188811188812
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/df8d5d7a443ddac3/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/df8d5d7a443ddac3/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "062c0884d8447e31",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.1,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.988575839888516,
+        "balanced_accuracy": 0.9811188811188812
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/062c0884d8447e31/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/binary/development_seed_42/062c0884d8447e31/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "e20154e89b3adcf7",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.8395585300118603,
+        "balanced_accuracy": 0.8326329836165063,
+        "validation_loss": 0.7595869861520765
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e20154e89b3adcf7/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e20154e89b3adcf7/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "355843f5eb775632",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.752070061837364,
+        "balanced_accuracy": 0.7680408758455317,
+        "validation_loss": 1.6365701796785308
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/355843f5eb775632/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/355843f5eb775632/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "787b5c7ea2e1d49e",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 10,
+        "effective_k": 10
+      },
+      "development_validation": {
+        "macro_f1": 0.8329435004411657,
+        "balanced_accuracy": 0.8358722768237696,
+        "validation_loss": 0.4362443727092475
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/787b5c7ea2e1d49e/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/787b5c7ea2e1d49e/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "e9dc9326e5d6267f",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.7573400763507576,
+        "balanced_accuracy": 0.7609088183837432,
+        "validation_loss": 1.7712447735503032
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e9dc9326e5d6267f/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/e9dc9326e5d6267f/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "0db149849ae85489",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 10,
+        "effective_k": 10
+      },
+      "development_validation": {
+        "macro_f1": 0.866027305076125,
+        "balanced_accuracy": 0.8661818130518533,
+        "validation_loss": 0.3458762247950894
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0db149849ae85489/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0db149849ae85489/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "0a18a201c5f6dc7d",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.8725448502887239,
+        "balanced_accuracy": 0.855515450608896
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0a18a201c5f6dc7d/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0a18a201c5f6dc7d/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "Edge",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "0fcee94a601bef78",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.910615084306386,
+        "balanced_accuracy": 0.9100526102612644
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0fcee94a601bef78/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/Edge/multiclass/development_seed_42/0fcee94a601bef78/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "e5f13342b9c15587",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9887082993026324,
+        "balanced_accuracy": 0.990941576227586,
+        "validation_loss": 0.0466313679605168
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/e5f13342b9c15587/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/e5f13342b9c15587/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "113251584c914011",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9868485464471758,
+        "balanced_accuracy": 0.9899078064136644,
+        "validation_loss": 0.0500277459944413
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/113251584c914011/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/113251584c914011/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "bbac440de1b60226",
+      "hyperparameters": {
+        "hidden_dim": 16,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 30,
+        "effective_k": 30
+      },
+      "development_validation": {
+        "macro_f1": 0.9905742872345548,
+        "balanced_accuracy": 0.9919753460415072,
+        "validation_loss": 0.0301289250153569
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/bbac440de1b60226/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/bbac440de1b60226/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "51ffd657c163400b",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.9891810671064476,
+        "balanced_accuracy": 0.9844322344322344,
+        "validation_loss": 0.0318521181540231
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/51ffd657c163400b/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/51ffd657c163400b/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "8318d7c868276521",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 32
+      },
+      "development_validation": {
+        "macro_f1": 0.9891810671064476,
+        "balanced_accuracy": 0.9844322344322344,
+        "validation_loss": 0.0318521181540231
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/8318d7c868276521/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/8318d7c868276521/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "9de5ac3a868646e1",
+      "hyperparameters": {
+        "max_depth": null,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "development_validation": {
+        "macro_f1": 0.9987382161902596,
+        "balanced_accuracy": 0.9981684981684982
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/9de5ac3a868646e1/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/9de5ac3a868646e1/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "binary",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "719198157887a8ef",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.9974821912626868,
+        "balanced_accuracy": 0.9980504792703276
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/719198157887a8ef/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/binary/development_seed_42/719198157887a8ef/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "MLP",
+      "candidate_id": "d00e5c30c1e5bfa0",
+      "hyperparameters": {
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.7772710268696581,
+        "balanced_accuracy": 0.7802117582834307,
+        "validation_loss": 0.2978627049271437
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d00e5c30c1e5bfa0/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d00e5c30c1e5bfa0/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT",
+      "candidate_id": "2467473b1dfe8ef2",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.8296308041955065,
+        "balanced_accuracy": 0.8271821490038214,
+        "validation_loss": 0.267685188626262
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/2467473b1dfe8ef2/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/2467473b1dfe8ef2/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+MI",
+      "candidate_id": "50d237aba0f89a17",
+      "hyperparameters": {
+        "hidden_dim": 128,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 50,
+        "effective_k": 32
+      },
+      "development_validation": {
+        "macro_f1": 0.8296308041955065,
+        "balanced_accuracy": 0.8271821490038214,
+        "validation_loss": 0.267685188626262
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/50d237aba0f89a17/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/50d237aba0f89a17/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA",
+      "candidate_id": "a537c5478f296ee5",
+      "hyperparameters": {
+        "hidden_dim": 16,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": null,
+        "effective_k": null
+      },
+      "development_validation": {
+        "macro_f1": 0.7955264152255075,
+        "balanced_accuracy": 0.7998469841686565,
+        "validation_loss": 0.2741824853951004
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/a537c5478f296ee5/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/a537c5478f296ee5/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "neural",
+      "model_name": "SHAT+CA+MI",
+      "candidate_id": "d8779a7e8a714c91",
+      "hyperparameters": {
+        "hidden_dim": 32,
+        "dropout": 0.3,
+        "channel_reduction": 4,
+        "requested_k": 20,
+        "effective_k": 20
+      },
+      "development_validation": {
+        "macro_f1": 0.8171876575980115,
+        "balanced_accuracy": 0.8139495482712207,
+        "validation_loss": 0.2558830319388978
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d8779a7e8a714c91/candidate_manifest.json",
+        "checkpoint": "artifacts/models/neural_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/d8779a7e8a714c91/model_checkpoint.pt"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "RandomForest",
+      "candidate_id": "67da55b38612d058",
+      "hyperparameters": {
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 600
+      },
+      "development_validation": {
+        "macro_f1": 0.8945140022320567,
+        "balanced_accuracy": 0.904189169760842
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/67da55b38612d058/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/67da55b38612d058/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    },
+    {
+      "dataset": "MQTT",
+      "task_mode": "multiclass",
+      "split_policy": "exclude_conflicting_groups",
+      "model_family": "classical",
+      "model_name": "XGBoost",
+      "candidate_id": "3bdc0e3e316024b4",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 8,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "development_validation": {
+        "macro_f1": 0.8969560504204297,
+        "balanced_accuracy": 0.9083863614580338
+      },
+      "development_artifacts": {
+        "candidate_manifest": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/3bdc0e3e316024b4/candidate_manifest.json",
+        "model": "artifacts/models/classical_validation_search/group_contained_identical_features/MQTT/multiclass/development_seed_42/3bdc0e3e316024b4/model.joblib"
+      },
+      "source_primary_split_policy": "group_contained_identical_features",
+      "source_primary_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
+      "selection_scope": "reuse_primary_selected_hyperparameters",
+      "retuning_performed": false,
+      "sensitivity_purpose": "Assess robustness after excluding identical-feature groups with conflicting labels."
+    }
+  ]
+}

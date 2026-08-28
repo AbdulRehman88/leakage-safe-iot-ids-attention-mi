@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-07-29T16:03:15.962126+00:00",
+  "dataset": "Edge",
+  "task_mode": "multiclass",
+  "development_seed": 42,
+  "policy": "group_contained_identical_features",
+  "candidate_count": 16,
+  "completed_in_this_run": 16,
+  "skipped_completed": 0,
+  "failed": 0,
+  "summary_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\validation_search\\classical\\group_contained_identical_features\\Edge\\multiclass\\development_seed_42\\candidate_summary.csv",
+  "test_metrics_computed": false
+}
