@@ -1,108 +1,149 @@
-\# Leakage-Safe Evaluation of Lightweight Attention and Mutual-Information Feature Selection for IoT and IIoT Intrusion Detection
+# Leakage-Safe Evaluation of Lightweight Attention and Mutual-Information Feature Selection for IoT and IIoT Intrusion Detection
 
+This repository provides the complete research software, configuration, audit records, locked experimental evidence, diagnostics, and publication artifacts for the study:
 
+**Leakage-Safe Evaluation of Lightweight Attention and Mutual-Information Feature Selection for IoT and IIoT Intrusion Detection**
 
-This repository contains the reproducible Python implementation for the paper:
+## Canonical implementation
 
+The executable study pipeline is located at:
 
+`IDS_revision_phase1/IDS_revision_phase1/`
 
-\*\*Leakage-Safe Evaluation of Lightweight Attention and Mutual-Information Feature Selection for IoT and IIoT Intrusion Detection\*\*
+All reproducibility commands and scientific verification procedures are documented in **[REPRODUCIBILITY.md](REPRODUCIBILITY.md)**.
 
+## Study scope
 
+The study independently evaluates four IoT/IIoT intrusion-detection datasets:
 
-\## Overview
+- CICIDS
+- Edge-IIoTset
+- MQTT-IoT-IDS2020
+- X-IIoTID
 
+Each dataset is evaluated for both binary and multiclass intrusion detection using five fixed seeds:
 
+`42, 123, 2024, 3407, 7777`
 
-The project implements a leakage-safe evaluation pipeline for lightweight neural intrusion detection models across four IoT/IIoT benchmark datasets:
+Seven models are evaluated:
 
+- MLP
+- SHAT
+- SHAT+MI
+- SHAT+CA
+- SHAT+CA+MI
+- Random Forest
+- XGBoost
 
+## Leakage-safe evaluation design
 
-\- CICIDS
+The pipeline implements:
 
-\- Edge-IIoTset
+- exact full-row duplicate removal before partitioning;
+- label-free effective-feature fingerprint grouping;
+- group-contained 70/10/20 train/validation/test allocation;
+- train-only feature-schema derivation;
+- train-only imputation, categorical encoding, scaling, MI feature selection, and class weighting;
+- validation-only model selection and early stopping;
+- configuration locking before held-out test evaluation;
+- one held-out test evaluation per locked run;
+- five-seed aggregation;
+- exact paired statistical comparisons;
+- conflicting-group sensitivity analysis.
 
-\- MQTT-IoT-IDS2020
+The preprocessing audit contains **60/60 validated dataset/task/seed/policy registries**.
 
-\- X-IIoTID
+## Reproducibility
 
+The complete executable workflow, exact dataset SHA-256 hashes, tested software environment, configuration procedure, stage order, locked identifiers, expected run counts, and audit targets are provided in:
 
+**[REPRODUCIBILITY.md](REPRODUCIBILITY.md)**
 
-The pipeline evaluates binary and multiclass task settings using five random seeds and reports macro-F1, balanced accuracy, weighted-F1, ROC-AUC, confusion matrices, per-class reports, runtime, and trainable parameter counts.
+The exact tested Python dependencies are provided in:
 
+`IDS_revision_phase1/IDS_revision_phase1/requirements-reproducibility.txt`
 
+## Reproducibility boundary
 
-\## Core Features
+The software pipeline begins from four prepared study-input CSV files:
 
+- `CICIDS.csv`
+- `Edge_Dataset.csv`
+- `MQTT_IOT_IDS2020.csv`
+- `X-IIOTID dataset.csv`
 
+Their exact SHA-256 hashes are defined in `REPRODUCIBILITY.md` and enforced by the initialization workflow.
 
-\- Leakage-safe train/validation/test splitting
+The repository does not include a separate procedure for reconstructing these four prepared CSV files from the complete upstream raw datasets. The hash-verified CSV files therefore define the reproducibility boundary of the software package. The datasets themselves are not redistributed here.
 
-\- Train-only imputation, categorical encoding, scaling, and MI feature selection
+## Dataset-integrity interpretation
 
-\- Validation-only early stopping
+Exact duplicate removal changes empirical record frequencies when repeated observations are present, particularly for CICIDS and MQTT-IoT-IDS2020. Reported performance therefore characterizes the post-clean, group-contained benchmark artifacts rather than the occurrence frequencies or class prevalence of complete source-traffic populations.
 
-\- Held-out test-only final evaluation
+Group-contained partitioning prevents identical effective-feature profiles from crossing train, validation, and test partitions. This strengthens leakage control while making the reported evaluation explicitly conditional on this partitioning policy.
 
-\- Five-seed reporting
+## Core verification targets
 
-\- Architecture ablation:
+| Verification item | Target |
+|---|---:|
+| Dataset SHA-256 checks | 4/4 |
+| Preprocessing registries | 60/60 passed |
+| Final feature dimensions | 76 / 54 / 32 / 61 |
+| Locked primary configurations | 56 |
+| Primary held-out evaluations | 280 |
+| Primary aggregate groups | 56 |
+| Sensitivity evaluations | 140 |
+| Sensitivity aggregate groups | 28 |
+| Neural validation candidates | 400 |
+| Statistical comparisons | 144 |
 
-&#x20; - MLP
+## Locked experimental identifiers
 
-&#x20; - SHAT
+Primary configuration lock:
 
-&#x20; - SHAT+MI
+`bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30`
 
-&#x20; - SHAT+CA
+Conflicting-group sensitivity lock:
 
-&#x20; - SHAT+CA+MI
+`3b005ee5b128f0ab8443edff36e84b1426aa7038cd91f7a6953b51e8fcecd286`
 
-\- MI top-k sensitivity: 10, 20, 30, 50, 100
+Controlled CPU benchmark ID:
 
-\- Hidden-dimension sensitivity: 16, 32, 64, 128
+`ac3ee6eedf8f9a59`
 
-\- Paper-ready tables and figures
+Controlled GPU/memory benchmark ID:
 
+`157ef235b71e7d7f`
 
+## Statistical interpretation
 
-\## Repository Structure
+The statistical analysis uses exact two-sided paired sign-flip tests over five paired seeds. With five pairs, the minimum attainable two-sided exact p-value is `0.0625`.
 
+Across 144 prespecified comparisons, the released evidence contains no nominal p < 0.05 comparisons and no Holm-adjusted rejections. Model rankings are therefore interpreted descriptively rather than as evidence of statistically significant superiority.
 
+## Efficiency interpretation
 
-```text
+Reported latency and memory measurements are controlled model-level measurements. They do not represent complete end-to-end IDS deployment performance and exclude traffic capture, feature extraction, preprocessing, storage/network I/O, alerting, integration overhead, energy consumption, and constrained-device execution.
 
-configs/
+The term *lightweight* refers to relative model compactness and controlled model-level computational behavior within the evaluated setting.
 
-&#x20; config.example.yaml
+## Scope of the evidence
 
+The study evaluates held-out performance independently within each dataset. The released evidence does not establish:
 
+- cross-dataset transfer;
+- temporal generalization;
+- concept-drift robustness;
+- open-set attack recognition;
+- live online IDS performance;
+- constrained-device deployment performance;
+- end-to-end system latency;
+- end-to-end energy consumption.
 
-src/
+## Provenance
 
-&#x20; data/
+Archived manifests may contain absolute Windows paths recorded during execution. These are provenance metadata only and are not required runtime paths. Executable configuration uses local paths supplied by the user.
 
-&#x20; models/
+## Releases and archival
 
-&#x20; training/
-
-&#x20; evaluation/
-
-&#x20; utils/
-
-
-
-scripts/
-
-&#x20; generate\_paper\_tables\_figures\_publication.py
-
-
-
-outputs/
-
-&#x20; paper\_ready/
-
-&#x20;   tables/
-
-&#x20;   figures/
-
+Versioned software releases are published through GitHub Releases and archived through the repository Zenodo integration. For exact reproduction, use the software release corresponding to the cited research-software version together with the SHA-256-verified study inputs defined in `REPRODUCIBILITY.md`.
