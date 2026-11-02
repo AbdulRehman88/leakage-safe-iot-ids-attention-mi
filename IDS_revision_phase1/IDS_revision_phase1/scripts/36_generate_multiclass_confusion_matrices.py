@@ -2268,10 +2268,10 @@ def load_run_confusion_source(
     final_root: Path,
 ) -> dict[str, Any]:
     if dataset_name == "CICIDS":
-        # The processed CICIDS file contains numeric multiclass
-        # identifiers without a verified semantic attack-name
-        # mapping. Preserve numeric labels internally and use
-        # neutral display names only at plotting time.
+        # Preserve the stored 0--6 CICIDS model-internal labels for
+        # confusion-matrix construction and alignment. The verified
+        # Class 1--7 semantic correspondence is applied only through
+        # publication display labels at plotting time.
         class_mapping: dict[int, str] = {}
     else:
         class_mapping = load_class_mapping(
@@ -2936,11 +2936,36 @@ def display_labels_for_dataset(
     construction or matrix alignment.
     """
     if dataset_name == "CICIDS":
-        return [
-            f"Class {index + 1}"
-            for index in range(
-                len(labels)
+        expected_internal_labels = [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+        ]
+
+        observed_internal_labels = [
+            str(label).strip()
+            for label in labels
+        ]
+
+        if observed_internal_labels != expected_internal_labels:
+            raise RuntimeError(
+                "CICIDS internal label order differs from the "
+                "verified 0--6 encoding: "
+                f"{observed_internal_labels}"
             )
+
+        return [
+            "Benign",
+            "DoS",
+            "PortScan",
+            "Web Attack",
+            "Bot",
+            "FTP-Patator",
+            "SSH-Patator",
         ]
 
     exact_replacements = {
@@ -3151,25 +3176,13 @@ def generate_individual_confusion_figures(
         )
 
         if (
-            display_labels is None
-            or len(display_labels)
-            != len(labels)
+                display_labels is None
+                or len(display_labels) != len(labels)
         ):
-            if dataset_name == "CICIDS":
-                display_labels = [
-                    f"Class {index + 1}"
-                    for index in range(
-                        len(labels)
-                    )
-                ]
-            else:
-                display_labels = [
-                    str(value).replace(
-                        "_",
-                        " ",
-                    )
-                    for value in labels
-                ]
+            display_labels = display_labels_for_dataset(
+                dataset_name,
+                labels,
+            )
 
         display_labels = [
             str(value)
@@ -3317,11 +3330,16 @@ def generate_individual_confusion_figures(
             labelpad=10,
         )
 
+        display_model_name = (
+            "Random Forest"
+            if result["selected_model"] == "RandomForest"
+            else result["selected_model"]
+        )
+
         axis.set_title(
             (
                 f"{pretty_dataset_name(dataset_name)}\n"
-                f"Best Model: "
-                f"{result['selected_model']}"
+                f"Highest Observed Mean: {display_model_name}"
             ),
             fontsize=TITLE_FONT,
             color="#000000",
@@ -3785,10 +3803,16 @@ def generate_figure(
         else:
             axis.set_ylabel("")
 
+        display_model_name = (
+            "Random Forest"
+            if result["selected_model"] == "RandomForest"
+            else result["selected_model"]
+        )
+
         axis.set_title(
             (
                 f"{pretty_dataset_name(dataset_name)}\n"
-                f"Best Model: {result['selected_model']}"
+                f"Highest Observed Mean: {display_model_name}"
             ),
             fontsize=LABEL_FONT,
             color="#000000",
@@ -3924,8 +3948,8 @@ def generate_figure(
             "across five independently seeded held-out test splits.\n"
             "Values summarize class-conditional prediction behavior; "
             "they are not pooled sample counts.\n"
-            "CICIDS is shown as Class 1?7 because no verified "
-            "semantic attack-name mapping is available."
+            "CICIDS uses the verified semantic mapping: Benign, DoS, "
+            "PortScan, Web Attack, Bot, FTP-Patator, and SSH-Patator."
         ),
         ha="center",
         va="bottom",

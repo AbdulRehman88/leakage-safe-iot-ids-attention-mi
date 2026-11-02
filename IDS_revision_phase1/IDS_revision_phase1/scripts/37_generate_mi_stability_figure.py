@@ -1879,7 +1879,7 @@ def generate_figure(
 
             if row_index == 1:
                 axis.set_xlabel(
-                    "Effective top-k",
+                    r"Effective MI feature size ($k_{\mathrm{eff}}$)",
                     fontsize=LABEL_FONT - 2,
                     color="#000000",
                 )

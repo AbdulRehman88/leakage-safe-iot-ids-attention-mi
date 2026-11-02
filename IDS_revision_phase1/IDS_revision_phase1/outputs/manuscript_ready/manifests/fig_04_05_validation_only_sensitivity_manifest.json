@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-08-01T07:55:08.218961+00:00",
+  "generated_utc": "2026-11-02T03:46:25.836680+00:00",
   "analysis_scope": "development_validation_only_sensitivity_figures",
   "publication_style_lock_sha256": "0e7750437e69ea304aaf6e6e99635d29b4d2b32fb8d83688e40ce6322a9da36a",
   "source_validation_candidate_count": 400,
@@ -13,12 +13,12 @@
     "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_04_validation_only_mi_top_k_sensitivity.png",
     "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_04_validation_only_mi_top_k_sensitivity.pdf",
     "source_data_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_04_validation_only_mi_top_k_sensitivity_source.csv",
-    "png_width": 10207,
+    "png_width": 10208,
     "png_height": 5599,
     "png_dpi_x": 599.9988,
     "png_dpi_y": 599.9988,
-    "png_sha256": "623f6299eb1d12deb202aa83f5550a7c4cfbdffa127159c0d691ec765cc5de0e",
-    "pdf_sha256": "0f878a7e46f1d6bc8d8f3ce5a05c6e6e4c012b728cec7ee98386da66ab5b3224"
+    "png_sha256": "39acf7104637e96c6ba15eac387b60660332ebb758d34c87c687f5584603565b",
+    "pdf_sha256": "6736e153370738a0825bb17cd42850dcab74c778fa51b1e85cf50e2f90a588a5"
   },
   "hidden_dimension_figure": {
     "metric": "validation_macro_f1",
@@ -27,12 +27,12 @@
     "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_05_validation_only_hidden_dimension_sensitivity.png",
     "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_05_validation_only_hidden_dimension_sensitivity.pdf",
     "source_data_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_05_validation_only_hidden_dimension_sensitivity_source.csv",
-    "png_width": 10209,
+    "png_width": 10210,
     "png_height": 5599,
     "png_dpi_x": 599.9988,
     "png_dpi_y": 599.9988,
-    "png_sha256": "3be4e599570aaad9b07734eeafa5247d6d7155da84db61b0c46f6f3f192d211c",
-    "pdf_sha256": "667dd73e14a6308d2ce86937890e65c199835104134f2f6956d5476d917c5d4c"
+    "png_sha256": "f5781f40f212e323993501bb08d5482491ca7e71fa7a8e8b892abc9a80c7307e",
+    "pdf_sha256": "735d352f2c5aebb925651b009d85b806b67b191e51a3215db5674dff68863e85"
   },
   "training_performed": false,
   "new_model_selection_for_test": false,

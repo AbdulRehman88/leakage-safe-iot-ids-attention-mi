@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-08-01T12:16:54.129023+00:00",
+  "generated_utc": "2026-11-02T03:50:41.026038+00:00",
   "figure_identity": "primary_policy_mi_feature_selection_stability",
   "publication_role": "supplementary",
   "publication_style_lock_sha256": "0e7750437e69ea304aaf6e6e99635d29b4d2b32fb8d83688e40ce6322a9da36a",
@@ -29,10 +29,10 @@
   "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_S01_mi_feature_selection_stability.pdf",
   "source_data_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_S01_mi_feature_selection_stability_source.csv",
   "png_width": 10176,
-  "png_height": 5508,
+  "png_height": 5520,
   "png_dpi_x": 599.9988,
   "png_dpi_y": 599.9988,
-  "png_sha256": "7cfdf98d3a55a36d5030741000e3868da24ea4ea5439ac8ea5d9cc5635137563",
-  "pdf_sha256": "a987377454edc5805c4c7ff08653a064bc4b9a0f760f4088927756bd1fdf2e79",
+  "png_sha256": "4674c2bdbff9b6e0e15a2c13b1a8d66afb381b8dad5097a1cdafcb6ba4140e92",
+  "pdf_sha256": "5af40771e6225484d57cd20e97c6d62ef9712aabd22650a5ee97e23ff4467ddc",
   "all_checks_passed": true
 }

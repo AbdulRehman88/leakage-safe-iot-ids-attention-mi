@@ -1183,7 +1183,7 @@ def generate_mi_top_k_figure(
                 row_index=row_index,
                 column_index=
                     column_index,
-                x_label="Effective top-k",
+                x_label=r"Effective MI feature size ($k_{\mathrm{eff}}$)",
             )
 
             if (
@@ -1383,7 +1383,7 @@ def generate_hidden_dimension_figure(
                 row_index=row_index,
                 column_index=
                     column_index,
-                x_label="Hidden dimension",
+                x_label=r"Hidden dimension ($d_{\mathrm{attn}}$)",
             )
 
             if (

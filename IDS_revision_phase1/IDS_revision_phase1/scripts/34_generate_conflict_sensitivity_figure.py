@@ -647,7 +647,12 @@ def generate_figure(
             )
 
             axis.set_yticklabels(
-                MODEL_ORDER,
+                [
+                    "Random Forest"
+                    if model_name == "RandomForest"
+                    else model_name
+                    for model_name in MODEL_ORDER
+                ],
                 fontsize=TICK_FONT - 2,
             )
 

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-08-01T08:28:58.920224+00:00",
+  "generated_utc": "2026-11-02T03:48:12.994909+00:00",
   "figure_identity": "controlled_single_thread_cpu_efficiency",
   "primary_configuration_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
   "publication_style_lock_sha256": "0e7750437e69ea304aaf6e6e99635d29b4d2b32fb8d83688e40ce6322a9da36a",
@@ -37,12 +37,12 @@
   "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_07_controlled_cpu_efficiency.png",
   "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_07_controlled_cpu_efficiency.pdf",
   "source_data_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_07_controlled_cpu_efficiency_source.csv",
-  "png_width": 10511,
+  "png_width": 10537,
   "png_height": 6823,
   "png_dpi_x": 599.9988,
   "png_dpi_y": 599.9988,
-  "png_sha256": "bbbfc541a07b7fd6a2cbc07fd9e0c8c0a5166f9b8e225ed9d06120fd52d1b27c",
-  "pdf_sha256": "d2108d14fe0329e49556fafcf4a31ac76208fa8cae0cfbfa3df202fef8bb163e",
+  "png_sha256": "b3113e754d31d42b8cce44251481ac864139f1991763faa8c89615d45523fa70",
+  "pdf_sha256": "5307791c0b66368a41ed288cf9ed0f43866e7f335945cd929c8266316b6b8767",
   "y_axis_minimum": 0.01,
   "y_axis_maximum": 100.0,
   "all_checks_passed": true

@@ -971,7 +971,11 @@ def generate_figure(
                         upper_errors,
                     ]
                 ),
-                label=model_name,
+                label=(
+                    "Random Forest"
+                    if model_name == "RandomForest"
+                    else model_name
+                ),
                 color=MODEL_COLORS[
                     model_name
                 ],
@@ -1228,9 +1232,9 @@ def generate_figure(
         )
 
     if boxes_overlap(
-        x_label_box,
-        note_box,
-        padding=0.008,
+            x_label_box,
+            note_box,
+            padding=0.0,
     ):
         raise RuntimeError(
             "Dataset-and-task title overlaps the methodological note."

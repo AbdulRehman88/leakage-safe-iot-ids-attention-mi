@@ -543,7 +543,11 @@ def generate_figure(
             means,
             width=bar_width * 0.92,
             yerr=standard_deviations,
-            label=model_name,
+            label=(
+                "Random Forest"
+                if model_name == "RandomForest"
+                else model_name
+            ),
             color=MODEL_COLORS[
                 model_name
             ],

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-08-01T12:05:52.646786+00:00",
+  "generated_utc": "2026-11-02T03:50:03.040720+00:00",
   "figure_identity": "five_seed_multiclass_confusion_matrices",
   "primary_configuration_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
   "publication_style_lock_sha256": "0e7750437e69ea304aaf6e6e99635d29b4d2b32fb8d83688e40ce6322a9da36a",
@@ -88,11 +88,11 @@
   "source_data_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_08_multiclass_confusion_matrices_source.csv",
   "selected_models_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_08_selected_multiclass_models.csv",
   "artifact_inventory_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_08_confusion_artifact_inventory.csv",
-  "png_width": 12040,
+  "png_width": 12042,
   "png_height": 9199,
   "png_dpi_x": 599.9988,
   "png_dpi_y": 599.9988,
-  "png_sha256": "9dedf230e26e26ec44d6dbd5cc694fa3cd88ac4330581603a2b0bd8b8e4ffdd5",
-  "pdf_sha256": "bdcc93259ba8f68272622815f124a02468ca91916a339ae341d1000270b78abe",
+  "png_sha256": "bdf228dca239bd484bc8f3d53887851eb06d792c9b6e0da82334f68d2d550837",
+  "pdf_sha256": "e6ebc7036459f02b66aa6746181e9b5a082e1dd71aaff433eba38fff13f4002b",
   "all_checks_passed": true
 }

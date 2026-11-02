@@ -69,3 +69,17 @@ requirements_full.txt
 !outputs/paper_ready/tables/*.tex
 !outputs/paper_ready/figures/*.png
 !outputs/paper_ready/figures/*.pdf
+# Local legacy/generated root outputs not part of the audited revision release
+/outputs/figures/
+/outputs/results/
+/outputs/paper_ready.zip
+
+# Local revision-audit and Overleaf comparison files
+/IDS_revision_phase1/IDS_revision_phase1/local_software_inventory.csv
+/IDS_revision_phase1/IDS_revision_phase1/outputs/manuscript_ready/figures/*_1.pdf
+
+# Re-assert Python cache exclusion after source-folder negation rules
+/src/data/__pycache__/
+
+# Legacy pre-revision paper-ready outputs; current release artifacts live under IDS_revision_phase1/IDS_revision_phase1/outputs/manuscript_ready
+/outputs/paper_ready/

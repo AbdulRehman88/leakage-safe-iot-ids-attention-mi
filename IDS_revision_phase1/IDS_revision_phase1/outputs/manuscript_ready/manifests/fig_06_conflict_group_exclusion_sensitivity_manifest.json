@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-08-01T08:10:25.259285+00:00",
+  "generated_utc": "2026-11-02T03:47:27.013425+00:00",
   "figure_identity": "conflict_group_exclusion_sensitivity",
   "primary_configuration_lock_sha256": "bd7c9181e817f3f2e191145019b4e3c3079bea415d20cb6288c4dfcb772eaf30",
   "sensitivity_configuration_lock_sha256": "3b005ee5b128f0ab8443edff36e84b1426aa7038cd91f7a6953b51e8fcecd286",
@@ -23,11 +23,11 @@
   "png_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_06_conflict_group_exclusion_sensitivity.png",
   "pdf_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\figures\\fig_06_conflict_group_exclusion_sensitivity.pdf",
   "source_data_path": "D:\\Dr_Abdul_Rehman\\IDS_Original\\IDS_revision_phase1\\IDS_revision_phase1\\outputs\\manuscript_ready\\source_data\\fig_06_conflict_group_exclusion_sensitivity_source.csv",
-  "png_width": 9159,
+  "png_width": 9157,
   "png_height": 5582,
   "png_dpi_x": 599.9988,
   "png_dpi_y": 599.9988,
-  "png_sha256": "cfe47c71866429afa9714b5db1884d3c3f8e9c8d5e725b723e84f13b20f3681a",
-  "pdf_sha256": "6622c43871cae95f194869374d41fdda29ccfd1a60dac361eebc32b1efca9e65",
+  "png_sha256": "8a7704b9aed985ba07380f1e0b892fec9602e4cfe3bec2d32beb189934613e87",
+  "pdf_sha256": "c80518325076b7fad6e4799d17a3f5637f7492e9e969c9170a29c16938a82579",
   "all_checks_passed": true
 }

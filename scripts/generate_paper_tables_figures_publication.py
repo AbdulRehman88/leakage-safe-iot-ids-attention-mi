@@ -105,6 +105,23 @@ def pretty_dataset_task(dataset_task):
 def short_class_label(label, dataset=None):
     """Compact labels for small IEEE figure panels."""
     s = str(label)
+    if dataset == "CICIDS":
+        cicids_labels = {
+            "1": "Benign",
+            "2": "DoS",
+            "3": "PortScan",
+            "4": "Web Attack",
+            "5": "Bot",
+            "6": "FTP-Patator",
+            "7": "SSH-Patator",
+        }
+
+        if s not in cicids_labels:
+            raise ValueError(
+                f"Unexpected CICIDS class label: {s}"
+            )
+
+        s = cicids_labels[s]
     replacements = {
         "DDoS_HTTP": "DDoS-H",
         "DDoS_ICMP": "DDoS-I",
