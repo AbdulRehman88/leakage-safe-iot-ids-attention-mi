@@ -1,6 +1,6 @@
 project:
   name: Leakage-Controlled-IoT-IIoT-IDS
-  paper_id: IoT-68481-2026
+  paper_id: IoT-73451-2026
   revision_version: 2.0.0
   python_required: '3.11'
   seeds:
